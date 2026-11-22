@@ -1,5 +1,5 @@
 +++
-title = "Mirzapur the Movie"
+title = "Mirzapur: The Movie"
 date = 2026-09-04T12:43:23+05:30
 draft = false
 mreviews = ["Mirzapur the Movie"]
