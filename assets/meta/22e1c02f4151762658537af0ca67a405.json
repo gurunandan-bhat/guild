@@ -1,0 +1,553 @@
+{
+	"id": 1538497,
+	"title": "Hexed",
+	"fcg_title": "Hexed",
+	"original_title": "Hexed",
+	"original_language": "en",
+	"genres": [
+		{
+			"id": 16,
+			"name": "Animation"
+		},
+		{
+			"id": 14,
+			"name": "Fantasy"
+		},
+		{
+			"id": 10751,
+			"name": "Family"
+		}
+	],
+	"overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+	"backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+	"poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+	"release_date": "2026-11-25",
+	"credits": {
+		"cast": [
+			{
+				"id": 130640,
+				"order": 0,
+				"name": "Hailee Steinfeld",
+				"profile_path": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg",
+				"character": "Billie Doe (voice)",
+				"gender": 1
+			},
+			{
+				"id": 80591,
+				"order": 1,
+				"name": "Rashida Jones",
+				"profile_path": "/cgWGm9eYCretBWeljPVtpRV7n6V.jpg",
+				"character": "Alice Doe (voice)",
+				"gender": 1
+			},
+			{
+				"id": 1038,
+				"order": 2,
+				"name": "Jodie Foster",
+				"profile_path": "/5emVgsLFlU6SmeBIFsF2Y7aqwtG.jpg",
+				"character": "Queen Celeste (voice)",
+				"gender": 1
+			},
+			{
+				"id": 27740,
+				"order": 3,
+				"name": "Walton Goggins",
+				"profile_path": "/5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg",
+				"character": "Beef Roger Crummchuk (voice)",
+				"gender": 2
+			},
+			{
+				"id": 31903,
+				"order": 4,
+				"name": "Henry Winkler",
+				"profile_path": "/c35LVOjB1gbY5iYzhN9PGIXUHWt.jpg",
+				"character": "Nigel (voice)",
+				"gender": 2
+			},
+			{
+				"id": 221018,
+				"order": 5,
+				"name": "Dan Stevens",
+				"profile_path": "/fFsgginZKH527o38ZfdDxuzx7Ew.jpg",
+				"character": "Hieronymous / Crystal Ball Greeter (voice)",
+				"gender": 2
+			},
+			{
+				"id": 224197,
+				"order": 6,
+				"name": "Brett Gelman",
+				"profile_path": "/ub2IuMWFNQGYghHTPq0lpmn2Ue0.jpg",
+				"character": "Principal Huggins (voice)",
+				"gender": 2
+			},
+			{
+				"id": 30364,
+				"order": 7,
+				"name": "Tracey Ullman",
+				"profile_path": "/cmug3uUXKBo9fhCcJk3pkgt1nvM.jpg",
+				"character": "Quill (voice)",
+				"gender": 1
+			},
+			{
+				"id": 11275,
+				"order": 8,
+				"name": "Stephen Fry",
+				"profile_path": "/dH7GuUZ8QPM9RN99ak9KKOkSkdS.jpg",
+				"character": "Quire (voice)",
+				"gender": 2
+			},
+			{
+				"id": 1346535,
+				"order": 9,
+				"name": "Samson Kayo",
+				"profile_path": "/jyGT8cgl6MEANOpRKoHgXaC1yp6.jpg",
+				"character": "Constable Beans (voice)",
+				"gender": 2
+			},
+			{
+				"id": 1468779,
+				"order": 10,
+				"name": "Jimmy O. Yang",
+				"profile_path": "/1QfCVmdNo4AqBdN54kc9DTBx84X.jpg",
+				"character": "Wizard Steve (voice)",
+				"gender": 2
+			},
+			{
+				"id": 1260038,
+				"order": 11,
+				"name": "Ron Funches",
+				"profile_path": "/DtULMxPvAlOKfrwISxdEffIKlk.jpg",
+				"character": "Wizard Francis (voice)",
+				"gender": 2
+			},
+			{
+				"id": 569590,
+				"order": 12,
+				"name": "Andrew Galloway",
+				"profile_path": "/o3YQ9x4E4xTBcPJJ4a5dMcE1PbF.jpg",
+				"character": "Moon Hype McInmoon (voice)",
+				"gender": 2
+			},
+			{
+				"id": 6696487,
+				"order": 13,
+				"name": "Kaylee Palau-Stayman",
+				"character": "Baby Billie (voice)"
+			},
+			{
+				"id": 6696489,
+				"order": 14,
+				"name": "Kina Green",
+				"character": "Young Alice (voice)"
+			},
+			{
+				"id": 4318724,
+				"order": 15,
+				"name": "Jaxson Tagami",
+				"character": "Bodie (voice)"
+			},
+			{
+				"id": 60252,
+				"order": 16,
+				"name": "Cheri Oteri",
+				"profile_path": "/A56szuLpt2yttvnHB49KNUZmD4b.jpg",
+				"character": "Hedda (voice)",
+				"gender": 1
+			},
+			{
+				"id": 11074,
+				"order": 17,
+				"name": "Kathy Najimy",
+				"profile_path": "/nqbZF7Igr0SC8Xq8y0jwmx0mLDN.jpg",
+				"character": "Raccoon Rhonda (voice)",
+				"gender": 1
+			},
+			{
+				"id": 4201,
+				"order": 18,
+				"name": "Wayne Knight",
+				"profile_path": "/yS3k7HZ8gSWyXrvvsX7V7oEmdHY.jpg",
+				"character": "Mike the Microwave (voice)",
+				"gender": 2
+			},
+			{
+				"id": 21088,
+				"order": 19,
+				"name": "Alan Tudyk",
+				"profile_path": "/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg",
+				"character": "Mumbo-Jumbotron / Enchanted Sign / Fleabag Floyd (voice)",
+				"gender": 2
+			},
+			{
+				"id": 79082,
+				"order": 20,
+				"name": "Randall Park",
+				"profile_path": "/u1QpbjVIKegk79DJG9HFmg9Ljv4.jpg",
+				"character": "Mr. Twinkleton (voice)",
+				"gender": 2
+			},
+			{
+				"id": 84213,
+				"order": 21,
+				"name": "Bill Farmer",
+				"profile_path": "/lhezx68R12s5Bsv7d77BrQb7tWA.jpg",
+				"character": "Ol' Whiskers (voice)",
+				"gender": 2
+			},
+			{
+				"id": 1716127,
+				"order": 22,
+				"name": "Pat McAfee",
+				"profile_path": "/cgUTi7n08ZJoQIst1uz9kAgOI81.jpg",
+				"character": "Rat McAfee (voice)",
+				"gender": 2
+			},
+			{
+				"id": 51382,
+				"order": 23,
+				"name": "Chris Parnell",
+				"profile_path": "/9Ga03Y9TVIqTZJ4I9rfL740ibgJ.jpg",
+				"character": "Gill (voice)",
+				"gender": 2
+			},
+			{
+				"id": 1546164,
+				"order": 24,
+				"name": "Sarah-Nicole Robles",
+				"profile_path": "/wfk8MRawUfhSpD4v6zwC3EuikIu.jpg",
+				"character": "Weeping Wilma (voice)",
+				"gender": 1
+			},
+			{
+				"id": 63978,
+				"order": 25,
+				"name": "Jodi Benson",
+				"profile_path": "/4mxtuq3mXLZwPKbI7t0KFxf0PRW.jpg",
+				"character": "Cursula (voice)",
+				"gender": 1
+			},
+			{
+				"id": 32905,
+				"order": 26,
+				"name": "Rachel Dratch",
+				"profile_path": "/j8vNwap7BM69dRz5zXVWvIn4lJ7.jpg",
+				"character": "Ms. Morgana Mage (voice)",
+				"gender": 1
+			},
+			{
+				"id": 932697,
+				"order": 27,
+				"name": "Ariana Madix",
+				"profile_path": "/1bWaWfh6iN7dt5KjksalEYtZm6t.jpg",
+				"character": "Passing Phone Witch (voice)",
+				"gender": 1
+			},
+			{
+				"id": 3889426,
+				"order": 28,
+				"name": "Abigail Barlow",
+				"profile_path": "/8w9o1DtrRpM05HD0ypbIE6CoS8K.jpg",
+				"character": "Lady Witcherton (voice)",
+				"gender": 1
+			},
+			{
+				"id": 226779,
+				"order": 29,
+				"name": "Kellie Geradi",
+				"character": "Owllie Hootstergar (voice)",
+				"gender": 1
+			},
+			{
+				"id": 1364882,
+				"order": 30,
+				"name": "Nicole Mitchell",
+				"character": "Hootie Witchell (voice)",
+				"gender": 1
+			},
+			{
+				"id": 1473878,
+				"order": 31,
+				"name": "Seth Boyden",
+				"character": "Mole Nose (voice)"
+			},
+			{
+				"id": 967699,
+				"order": 32,
+				"name": "Jeremy Milton",
+				"character": "Dapper Frog (voice)",
+				"gender": 2
+			},
+			{
+				"id": 111513,
+				"order": 33,
+				"name": "Yvette Nicole Brown",
+				"profile_path": "/7cJowCcDPnyXqHJ46GgSNHomUGo.jpg",
+				"character": "Scared Tea Cup (voice)",
+				"gender": 1
+			},
+			{
+				"id": 21132,
+				"order": 34,
+				"name": "Abraham Benrubi",
+				"profile_path": "/d5pQ1PCv0XDnYXZTbX2t5r4AMph.jpg",
+				"character": "Dennis the Door (voice)",
+				"gender": 2
+			},
+			{
+				"id": 1453782,
+				"order": 35,
+				"name": "Shane Glick",
+				"character": "Webbed Wilbur (voice)"
+			},
+			{
+				"id": 1447307,
+				"order": 36,
+				"name": "Josie Trinidad",
+				"profile_path": "/rMwIL53SKwZJu7WFW1fcYIVTxhP.jpg",
+				"character": "Rebecca Widowblack (voice)",
+				"gender": 1
+			},
+			{
+				"id": 77880,
+				"order": 37,
+				"name": "Josh Dallas",
+				"profile_path": "/p5ZpeV8E0JLu8gd7Y3w1OHRl5pS.jpg",
+				"character": "Snouts Hamhock (voice)",
+				"gender": 2
+			},
+			{
+				"id": 6696505,
+				"order": 38,
+				"name": "Jasmin Atiles",
+				"character": "Carpet Spider (voice)"
+			},
+			{
+				"id": 5812481,
+				"order": 39,
+				"name": "Natalia Adame Mendoza",
+				"character": "Nataliandra Sage (voice)",
+				"gender": 1
+			},
+			{
+				"id": 21198,
+				"order": 40,
+				"name": "Peter Sohn",
+				"profile_path": "/8cQGViF2lXlcsAIvFUMWboXYXIu.jpg",
+				"character": "Freaked-Out Checker (voice)",
+				"gender": 2
+			},
+			{
+				"id": 3661296,
+				"order": 41,
+				"name": "Mason Haynes",
+				"character": "Additional Voices (voice)"
+			},
+			{
+				"id": 5841756,
+				"order": 42,
+				"name": "James Romo",
+				"character": "Additional Voices (voice)"
+			},
+			{
+				"id": 3887818,
+				"order": 43,
+				"name": "Dylan Stayman",
+				"character": "Additional Voices (voice)"
+			},
+			{
+				"id": 1234166,
+				"order": 44,
+				"name": "Dulce María",
+				"profile_path": "/5inU4mp4gn3tcd0DRGHJ0g4LXrY.jpg",
+				"character": "Alice Doe (Spanish Voice)",
+				"gender": 1
+			}
+		],
+		"crew": [
+			{
+				"id": 1461394,
+				"name": "Jason Hand",
+				"profile_path": "/gepbkgavGdDXdNbQzdFaxayTpoH.jpg",
+				"job": "Director",
+				"department": "Directing",
+				"gender": 2
+			},
+			{
+				"id": 56612,
+				"name": "Roy Conli",
+				"profile_path": "/dGvEOrR2GtGiI95CHVQzgrPH1D5.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1318201,
+				"name": "Jared Bush",
+				"profile_path": "/50XtrC5NMcqiYMXNmuNVY5tUl34.jpg",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 2375591,
+				"name": "Fawn Veerasunthorn",
+				"profile_path": "/xk9R1RsUOcckKRgcqVqZNbxv12P.jpg",
+				"job": "Director",
+				"department": "Directing",
+				"gender": 1
+			},
+			{
+				"id": 1447307,
+				"name": "Josie Trinidad",
+				"profile_path": "/rMwIL53SKwZJu7WFW1fcYIVTxhP.jpg",
+				"job": "Co-Director",
+				"department": "Directing",
+				"gender": 1
+			},
+			{
+				"id": 1999218,
+				"name": "Yvett Merino",
+				"profile_path": "/lWDGq9RsYDayXIqdyXz1yHzo2tU.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1645150,
+				"name": "Matt Walker",
+				"job": "Executive Music Producer",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 3578561,
+				"name": "Grace C. Kim",
+				"job": "Casting",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1394418,
+				"name": "Jeremy Bowker",
+				"profile_path": "/en5kd72MYfcJNXsRT0hzZZjz3wr.jpg",
+				"job": "Supervising Sound Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1802871,
+				"name": "Kris Bowers",
+				"profile_path": "/qL0TnImRmCRIcoQy1d3GjTPKCLn.jpg",
+				"job": "Original Music Composer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 130640,
+				"name": "Hailee Steinfeld",
+				"profile_path": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg",
+				"job": "Songs",
+				"department": "Sound",
+				"gender": 1
+			},
+			{
+				"id": 1447307,
+				"name": "Josie Trinidad",
+				"profile_path": "/rMwIL53SKwZJu7WFW1fcYIVTxhP.jpg",
+				"job": "Story",
+				"department": "Writing",
+				"gender": 1
+			},
+			{
+				"id": 1318201,
+				"name": "Jared Bush",
+				"profile_path": "/50XtrC5NMcqiYMXNmuNVY5tUl34.jpg",
+				"job": "Screenplay",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 1513971,
+				"name": "Dana Ledoux Miller",
+				"profile_path": "/1I3PoFUABjxIxuPQKI9zAaoyMj3.jpg",
+				"job": "Screenplay",
+				"department": "Writing",
+				"gender": 1
+			},
+			{
+				"id": 1397844,
+				"name": "Gabriel Guy",
+				"profile_path": "/aVNCwdqmJmY8vjivPw4p4kLd3l0.jpg",
+				"job": "Sound Re-Recording Mixer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1397844,
+				"name": "Gabriel Guy",
+				"profile_path": "/aVNCwdqmJmY8vjivPw4p4kLd3l0.jpg",
+				"job": "Production Sound Mixer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1318201,
+				"name": "Jared Bush",
+				"profile_path": "/50XtrC5NMcqiYMXNmuNVY5tUl34.jpg",
+				"job": "Story",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 567562,
+				"name": "Phil Johnston",
+				"profile_path": "/vJyBKru0qi8YKiTPSxaZj08mkOS.jpg",
+				"job": "Story",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 56678,
+				"name": "Clare Knight",
+				"job": "Editor",
+				"department": "Editing",
+				"gender": 1
+			},
+			{
+				"id": 967699,
+				"name": "Jeremy Milton",
+				"job": "Editor",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 567562,
+				"name": "Phil Johnston",
+				"profile_path": "/vJyBKru0qi8YKiTPSxaZj08mkOS.jpg",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 3641282,
+				"name": "Juan Pablo Reyes Lancaster-Jones",
+				"profile_path": "/99Pt4AFzbANVBZFn3KPRnvppxaB.jpg",
+				"job": "Co-Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1464403,
+				"name": "James E. Hasman",
+				"job": "Associate Producer",
+				"department": "Production"
+			},
+			{
+				"id": 1994830,
+				"name": "Debbie G. Yu",
+				"job": "In Memory Of",
+				"department": "Crew"
+			}
+		]
+	}
+}

@@ -1,0 +1,580 @@
+{
+	"id": 1765072,
+	"title": "You Can See Everything",
+	"fcg_title": "You Can See Everything",
+	"original_title": "You Can See Everything",
+	"original_language": "en",
+	"genres": [
+		{
+			"id": 99,
+			"name": "Documentary"
+		}
+	],
+	"overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+	"backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+	"poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+	"release_date": "2026-10-16",
+	"credits": {
+		"cast": [
+			{
+				"id": 2269143,
+				"order": 0,
+				"name": "Elizabeth Holmes",
+				"profile_path": "/s7ej8dZ7zncd4nPBrkBUbArnTJl.jpg",
+				"character": "Self",
+				"gender": 1
+			},
+			{
+				"id": 1212667,
+				"order": 1,
+				"name": "Nathan Fielder",
+				"profile_path": "/x0UOcjml8WnBfnb89QOh0iXM0w0.jpg",
+				"character": "Self",
+				"gender": 2
+			},
+			{
+				"id": 6462200,
+				"order": 2,
+				"name": "Billy Evans",
+				"profile_path": "/tLOCcMkylvIES7ZKFv6Dks6XmD.jpg",
+				"character": "Self",
+				"gender": 2
+			},
+			{
+				"id": 71070,
+				"order": 3,
+				"name": "Amanda Seyfried",
+				"profile_path": "/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg",
+				"character": "Self / Elizabeth Holmes",
+				"gender": 1
+			},
+			{
+				"id": 984629,
+				"order": 4,
+				"name": "Christopher Abbott",
+				"profile_path": "/bE7zzh60RXydH3p632ZZSmsTlcn.jpg",
+				"character": "Billy Evans",
+				"gender": 2
+			},
+			{
+				"id": 1405665,
+				"order": 5,
+				"name": "Lance Oppenheim",
+				"profile_path": "/h12zgCaZ24imkZlw0nry9T9mjGD.jpg",
+				"character": "Self",
+				"gender": 2
+			},
+			{
+				"id": 6552342,
+				"order": 6,
+				"name": "Christian Rasmus Holmes IV",
+				"profile_path": "/m27JLpdojcJXaRM9gGUaomSUz0a.jpg",
+				"character": "Self",
+				"gender": 2
+			},
+			{
+				"id": 6552346,
+				"order": 7,
+				"name": "Noel Anne Holmes",
+				"profile_path": "/ja5uFBObNtfDTCq8ETefkoxoV47.jpg",
+				"character": "Self",
+				"gender": 1
+			},
+			{
+				"id": 78404,
+				"order": 8,
+				"name": "Gary Wilmes",
+				"profile_path": "/6HdPMSnldhYWdJiH3yvWDUNDFGs.jpg",
+				"character": "A24 Executive",
+				"gender": 2
+			},
+			{
+				"id": 1386927,
+				"order": 9,
+				"name": "Phillip Andre Botello",
+				"profile_path": "/wzLtwcPc8VGYwBqeHl9d7gMVixL.jpg",
+				"character": "A24 Executive",
+				"gender": 2
+			},
+			{
+				"id": 1693304,
+				"order": 10,
+				"name": "Nick Choksi",
+				"profile_path": "/vL3esAIG5zAghhSkBgGIBqqNqrw.jpg",
+				"character": "Friend",
+				"gender": 2
+			},
+			{
+				"id": 2269144,
+				"order": 11,
+				"name": "Ramesh Balwani",
+				"profile_path": "/vdY9Cd0XYszVNPjCQC4iD3KblBG.jpg",
+				"character": "Self (archive footage) (uncredited)",
+				"gender": 2
+			}
+		],
+		"crew": [
+			{
+				"id": 1212667,
+				"name": "Nathan Fielder",
+				"profile_path": "/x0UOcjml8WnBfnb89QOh0iXM0w0.jpg",
+				"job": "Director",
+				"department": "Directing",
+				"gender": 2
+			},
+			{
+				"id": 1405665,
+				"name": "Lance Oppenheim",
+				"profile_path": "/h12zgCaZ24imkZlw0nry9T9mjGD.jpg",
+				"job": "Director",
+				"department": "Directing",
+				"gender": 2
+			},
+			{
+				"id": 1966583,
+				"name": "Ari Balouzian",
+				"profile_path": "/jtuiVE9M1D8ALzLltv1tfCKJfMt.jpg",
+				"job": "Original Music Composer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1405665,
+				"name": "Lance Oppenheim",
+				"profile_path": "/h12zgCaZ24imkZlw0nry9T9mjGD.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1212667,
+				"name": "Nathan Fielder",
+				"profile_path": "/x0UOcjml8WnBfnb89QOh0iXM0w0.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1546947,
+				"name": "Tatiana Bears",
+				"profile_path": "/p4H93nztfJSo1RjtP0J2jGNhHzJ.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 2575675,
+				"name": "Maggie Ambrose",
+				"profile_path": "/lc60TVgLlboGjRZ0j5l3V3De9o1.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1512982,
+				"name": "Adam Locke-Norton",
+				"job": "Editor",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 4423295,
+				"name": "Abigail Rowe",
+				"job": "Co-Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 2585987,
+				"name": "Christian Vazquez",
+				"job": "Co-Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1426834,
+				"name": "David Bolen",
+				"profile_path": "/9wpcAoP5uV1B5s1EKKbBUbLrzuB.jpg",
+				"job": "Director of Photography",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 1665174,
+				"name": "Eric Notarnicola",
+				"profile_path": "/eMFxgVl9TkTuaj0rc2wQT6Vn5p.jpg",
+				"job": "Co-Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 2988339,
+				"name": "David M. Shayne",
+				"job": "Co-Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 966515,
+				"name": "Alex DiGerlando",
+				"profile_path": "/efmjGOsua5vWkMDh79bFJYEFIoa.jpg",
+				"job": "Production Design",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 2665629,
+				"name": "Emily Osborne",
+				"profile_path": "/zqEIFRddw4JlcbdJ2IIHWVZ1MDS.jpg",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 3956848,
+				"name": "Jack Davis",
+				"profile_path": "/3dcIdWnAM87NLqKDJpwhfiOg7yX.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 2474232,
+				"name": "Joshua Gonzales",
+				"job": "Executive In Charge Of Production",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 54693,
+				"name": "Emma Stone",
+				"profile_path": "/mstXxlDqhoK0s0molsNpskJ1wLH.jpg",
+				"job": "Thanks",
+				"department": "Crew",
+				"gender": 1
+			},
+			{
+				"id": 1760490,
+				"name": "Teddy Blanks",
+				"profile_path": "/cgGmqpbiEWxx2eWejXfgZTF0Xrz.jpg",
+				"job": "Title Designer",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 1953257,
+				"name": "Matthew Atwood",
+				"job": "Gaffer",
+				"department": "Lighting",
+				"gender": 2
+			},
+			{
+				"id": 40141,
+				"name": "Paul Hsu",
+				"job": "Supervising Sound Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 2370457,
+				"name": "Alice Johnson",
+				"job": "First Assistant Director",
+				"department": "Directing",
+				"gender": 1
+			},
+			{
+				"id": 2639388,
+				"name": "Abby Harri",
+				"profile_path": "/qrQdL4znVqkiW2CDS5iR802slws.jpg",
+				"job": "Casting",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1640646,
+				"name": "Dave McCary",
+				"profile_path": "/6zFQsAZCcAwKmh4BzJwLFmbTAIe.jpg",
+				"job": "Thanks",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 3254765,
+				"name": "Jonathan Mitchell",
+				"job": "Camera Operator",
+				"department": "Camera"
+			},
+			{
+				"id": 1972017,
+				"name": "Rita Walsh",
+				"job": "Post Production Supervisor",
+				"department": "Crew",
+				"gender": 1
+			},
+			{
+				"id": 2594560,
+				"name": "Richard Carlos",
+				"profile_path": "/3iyN1ctfMSgkHxRDMLx2gV8N826.jpg",
+				"job": "Sound Mixer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 40141,
+				"name": "Paul Hsu",
+				"job": "Sound Re-Recording Mixer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 3286999,
+				"name": "Nicole Townsend",
+				"job": "Production Supervisor",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 2370456,
+				"name": "Damien Vandercruyssen",
+				"job": "Colorist",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 3219990,
+				"name": "Parisa Rezvani",
+				"job": "Digital Imaging Technician",
+				"department": "Camera"
+			},
+			{
+				"id": 3431475,
+				"name": "Leigh Stiepel",
+				"job": "Digital Imaging Technician",
+				"department": "Camera"
+			},
+			{
+				"id": 4727256,
+				"name": "Stephen Coleman",
+				"job": "Second Assistant Director",
+				"department": "Directing",
+				"gender": 2
+			},
+			{
+				"id": 2575675,
+				"name": "Maggie Ambrose",
+				"profile_path": "/lc60TVgLlboGjRZ0j5l3V3De9o1.jpg",
+				"job": "Unit Production Manager",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1403392,
+				"name": "Molly Mikula",
+				"job": "Art Direction",
+				"department": "Art",
+				"gender": 1
+			},
+			{
+				"id": 1122387,
+				"name": "Rebecca Meis DeMarco",
+				"job": "Set Decoration",
+				"department": "Art",
+				"gender": 1
+			},
+			{
+				"id": 1949332,
+				"name": "Katina Danabassis",
+				"job": "Costume Design",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 3287009,
+				"name": "Jordan Henderson",
+				"job": "Assistant Costume Designer",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 4208094,
+				"name": "Jessica Wegrzyn",
+				"job": "Assistant Costume Designer",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 1555207,
+				"name": "Stephanie Pasicov",
+				"job": "Makeup Designer",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 1416796,
+				"name": "Kerrie Smith",
+				"job": "Hair Designer",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 3261266,
+				"name": "Austin LoCicero",
+				"job": "Gaffer",
+				"department": "Lighting"
+			},
+			{
+				"id": 3254765,
+				"name": "Jonathan Mitchell",
+				"job": "Additional Director of Photography",
+				"department": "Camera"
+			},
+			{
+				"id": 2503573,
+				"name": "Chris Keenan",
+				"job": "Key Grip",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 1509390,
+				"name": "Lou Massa",
+				"job": "Key Grip",
+				"department": "Camera"
+			},
+			{
+				"id": 2072619,
+				"name": "Ted Pacult",
+				"job": "Executive In Charge Of Post Production",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 3576432,
+				"name": "Matt Westlake",
+				"job": "Assistant Editor",
+				"department": "Editing"
+			},
+			{
+				"id": 2782660,
+				"name": "Aashish D'Mello",
+				"job": "Assistant Editor",
+				"department": "Editing"
+			},
+			{
+				"id": 3552327,
+				"name": "Isaiah Fernandez",
+				"job": "Assistant Editor",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 4483688,
+				"name": "Christopher Guzman",
+				"job": "Digital Intermediate Producer",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 2545937,
+				"name": "Jiho Kim",
+				"job": "Sound Editor",
+				"department": "Sound"
+			},
+			{
+				"id": 1406898,
+				"name": "Allan Zaleski",
+				"job": "Sound Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 6471607,
+				"name": "Ellen Oppenheim",
+				"job": "Thanks",
+				"department": "Crew",
+				"gender": 1
+			},
+			{
+				"id": 6471605,
+				"name": "Roy Oppenheim",
+				"job": "Thanks",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 6597489,
+				"name": "Otto Oppenheim",
+				"job": "Thanks",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 6696152,
+				"name": "Genesis Kuhl",
+				"job": "Contact Lens Technician",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 2056248,
+				"name": "Grant Wilfley",
+				"job": "Background Casting Director",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 2056249,
+				"name": "Melissa Braun",
+				"job": "Background Casting Director",
+				"department": "Production"
+			},
+			{
+				"id": 1867338,
+				"name": "Nikita Dolese",
+				"job": "Background Casting Director",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1474151,
+				"name": "Allison Hall",
+				"job": "Background Casting Director",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1941579,
+				"name": "Edgar T. Gómez",
+				"job": "Gaffer",
+				"department": "Lighting",
+				"gender": 2
+			},
+			{
+				"id": 6696160,
+				"name": "Jason Murray",
+				"job": "Production Accountant",
+				"department": "Production"
+			},
+			{
+				"id": 1648059,
+				"name": "Sean Heilig",
+				"job": "Transportation Captain",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1966583,
+				"name": "Ari Balouzian",
+				"profile_path": "/jtuiVE9M1D8ALzLltv1tfCKJfMt.jpg",
+				"job": "Music Score Producer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1966583,
+				"name": "Ari Balouzian",
+				"profile_path": "/jtuiVE9M1D8ALzLltv1tfCKJfMt.jpg",
+				"job": "Scoring Mixer",
+				"department": "Sound",
+				"gender": 2
+			}
+		]
+	}
+}

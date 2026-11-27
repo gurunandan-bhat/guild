@@ -1,0 +1,582 @@
+{
+	"id": 1551025,
+	"title": "Guarding Stars",
+	"fcg_title": "Guarding Stars",
+	"original_title": "Guarding Stars",
+	"original_language": "en",
+	"genres": [
+		{
+			"id": 10749,
+			"name": "Romance"
+		},
+		{
+			"id": 35,
+			"name": "Comedy"
+		}
+	],
+	"overview": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
+	"backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+	"poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
+	"release_date": "2026-11-18",
+	"credits": {
+		"cast": [
+			{
+				"id": 85825,
+				"order": 0,
+				"name": "Leighton Meester",
+				"profile_path": "/6P8sa2eR2wpNkA1n1NVHREaeXPV.jpg",
+				"character": "Hannah",
+				"gender": 1
+			},
+			{
+				"id": 49623,
+				"order": 1,
+				"name": "Jared Padalecki",
+				"profile_path": "/dTV5ImKP5uIdFShiG3VFbbjLFWo.jpg",
+				"character": "Jack Stapleton",
+				"gender": 2
+			},
+			{
+				"id": 1533,
+				"order": 2,
+				"name": "Andie MacDowell",
+				"profile_path": "/akeheO4i3cR1HpSU8yu9HrLcsKm.jpg",
+				"character": "Connie Stapleton",
+				"gender": 1
+			},
+			{
+				"id": 3664065,
+				"order": 3,
+				"name": "Noah LaLonde",
+				"profile_path": "/kFN2p5zW8kbsLaEOA4usN88lq86.jpg",
+				"character": "Hank Stapleton",
+				"gender": 2
+			},
+			{
+				"id": 117431,
+				"order": 4,
+				"name": "Shaun Johnston",
+				"profile_path": "/8QeE3VvD3Gin7xSkfc24iqcs716.jpg",
+				"character": "Doc",
+				"gender": 2
+			},
+			{
+				"id": 3073224,
+				"order": 5,
+				"name": "Toby Sandeman",
+				"profile_path": "/5ZmXTHbRlbkQDtga4Cbk447osUY.jpg",
+				"character": "Robbie",
+				"gender": 2
+			},
+			{
+				"id": 563045,
+				"order": 6,
+				"name": "Rachael Ancheril",
+				"profile_path": "/3TI7FK8h8eWIX4gCNhxr77i1NAy.jpg",
+				"character": "Taylor",
+				"gender": 1
+			},
+			{
+				"id": 565430,
+				"order": 7,
+				"name": "Phil Brooks",
+				"profile_path": "/357pyjyvFFJLkwBpTopy2KnyDRA.jpg",
+				"character": "Doghouse",
+				"gender": 2
+			},
+			{
+				"id": 1121961,
+				"order": 8,
+				"name": "Siobhan Williams",
+				"profile_path": "/2vU6JzU9SVBDgjvTUV0nMoaOCZc.jpg",
+				"character": "Ella Mae",
+				"gender": 1
+			},
+			{
+				"id": 87766,
+				"order": 9,
+				"name": "Greg Lawson",
+				"profile_path": "/7JzK4hRLX29FJRkHwP2OFGgVxqS.jpg",
+				"character": "Glen",
+				"gender": 2
+			},
+			{
+				"id": 1947828,
+				"order": 10,
+				"name": "Tess Degenstein",
+				"profile_path": "/lV2W5s1oR2Hp3PRQtYnOOv6wCgK.jpg",
+				"character": "Deputy Nadine Turner",
+				"gender": 1
+			},
+			{
+				"id": 3286853,
+				"order": 11,
+				"name": "Walker Hayes",
+				"profile_path": "/8kC7c8lO9grfgCP5FxLmEKCKMP6.jpg",
+				"character": "Sheriff Sanderson",
+				"gender": 2
+			},
+			{
+				"id": 4733756,
+				"order": 12,
+				"name": "Zoe Kosovic",
+				"profile_path": "/txYng7NF0ypn9RwYuj424RPNFAn.jpg",
+				"character": "Clementine",
+				"gender": 1
+			},
+			{
+				"id": 6696328,
+				"order": 13,
+				"name": "Henrik Bosovich",
+				"character": "Wyatt"
+			},
+			{
+				"id": 1287589,
+				"order": 14,
+				"name": "Jake Foy",
+				"profile_path": "/zGdd4rmmyab9YXcsI6un06kzbJ9.jpg",
+				"character": "Brody",
+				"gender": 2
+			},
+			{
+				"id": 1406035,
+				"order": 15,
+				"name": "Giles Panton",
+				"profile_path": "/ixZb1aUaL7yScZYLgUU9LS2Grwk.jpg",
+				"character": "Jesse",
+				"gender": 2
+			},
+			{
+				"id": 1224832,
+				"order": 16,
+				"name": "Genevieve Padalecki",
+				"profile_path": "/vbXmBrlWXAGSkkuUXiRMu7drskL.jpg",
+				"character": "Anna",
+				"gender": 1
+			},
+			{
+				"id": 4027326,
+				"order": 17,
+				"name": "Bryan McHale",
+				"character": "Dr. Eric Dehaan"
+			},
+			{
+				"id": 2728316,
+				"order": 18,
+				"name": "Ava Max",
+				"profile_path": "/ajW6BTIV8ixeevdNTJl557sVynX.jpg",
+				"character": "Kennedy Monroe",
+				"gender": 1
+			},
+			{
+				"id": 6696330,
+				"order": 19,
+				"name": "Shepherd Padalecki",
+				"character": "Young Jack"
+			},
+			{
+				"id": 3949787,
+				"order": 20,
+				"name": "Colette Nwachi",
+				"character": "Nurse",
+				"gender": 1
+			},
+			{
+				"id": 4317843,
+				"order": 21,
+				"name": "William Kosovic",
+				"profile_path": "/cvZfGqmFkehA32phRUxXi83lPgM.jpg",
+				"character": "Young Drew",
+				"gender": 2
+			},
+			{
+				"id": 5100823,
+				"order": 22,
+				"name": "Laney Hayes",
+				"character": "Sheriff Sanderson's Wife"
+			},
+			{
+				"id": 2675250,
+				"order": 23,
+				"name": "Ryan Mah",
+				"profile_path": "/28pyjtzP3uEUTiTBLMNZu9qBWLu.jpg",
+				"character": "Avram (uncredited)",
+				"gender": 2
+			}
+		],
+		"crew": [
+			{
+				"id": 1223175,
+				"name": "Elizabeth Allen Rosenbaum",
+				"profile_path": "/zr1e4DoXsENXlb6SyG0I8IVceoW.jpg",
+				"job": "Director",
+				"department": "Directing",
+				"gender": 1
+			},
+			{
+				"id": 2577849,
+				"name": "Katherine Center",
+				"job": "Novel",
+				"department": "Writing"
+			},
+			{
+				"id": 59963,
+				"name": "Gina Matthews",
+				"profile_path": "/u0MTaTCA2LpOczRvuae0vxRjl86.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1224832,
+				"name": "Genevieve Padalecki",
+				"profile_path": "/vbXmBrlWXAGSkkuUXiRMu7drskL.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 49623,
+				"name": "Jared Padalecki",
+				"profile_path": "/dTV5ImKP5uIdFShiG3VFbbjLFWo.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 180794,
+				"name": "Grant Scharbo",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1465491,
+				"name": "Robin Mulcahy Fisichella",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 186605,
+				"name": "Terri Douglas",
+				"profile_path": "/6yRCc5oKalchZuRvVJJbEDNmLEd.jpg",
+				"job": "ADR Voice Casting",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 122517,
+				"name": "Erin Cardillo",
+				"profile_path": "/33gSoIPWaKD3RIMRrEa2JOpVGEY.jpg",
+				"job": "Screenplay",
+				"department": "Writing",
+				"gender": 1
+			},
+			{
+				"id": 1213588,
+				"name": "Richard Keith",
+				"profile_path": "/76RM3mzcjL1Ih4gLsTkhDYGIsjJ.jpg",
+				"job": "Screenplay",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 2094441,
+				"name": "Jayna Mansbridge",
+				"job": "Costume Design",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 59963,
+				"name": "Gina Matthews",
+				"profile_path": "/u0MTaTCA2LpOczRvuae0vxRjl86.jpg",
+				"job": "Screenplay",
+				"department": "Writing",
+				"gender": 1
+			},
+			{
+				"id": 180794,
+				"name": "Grant Scharbo",
+				"job": "Screenplay",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 1223175,
+				"name": "Elizabeth Allen Rosenbaum",
+				"profile_path": "/zr1e4DoXsENXlb6SyG0I8IVceoW.jpg",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 2577849,
+				"name": "Katherine Center",
+				"job": "Executive Producer",
+				"department": "Production"
+			},
+			{
+				"id": 1761657,
+				"name": "Matt Sakatani Roe",
+				"profile_path": "/uQ6IlrGOw0KTRDgYozVtwYxWUiO.jpg",
+				"job": "Director of Photography",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 1426735,
+				"name": "Paul Healy",
+				"job": "Production Design",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 57087,
+				"name": "Emma E. Hickox",
+				"job": "Editor",
+				"department": "Editing",
+				"gender": 1
+			},
+			{
+				"id": 172756,
+				"name": "Robert Duncan",
+				"job": "Original Music Composer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 3116680,
+				"name": "Jen Ross",
+				"job": "Music Supervisor",
+				"department": "Sound",
+				"gender": 1
+			},
+			{
+				"id": 2412577,
+				"name": "Jamie Ember",
+				"job": "Casting",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1993875,
+				"name": "Bethan Mowat",
+				"job": "First Assistant Director",
+				"department": "Directing"
+			},
+			{
+				"id": 2725993,
+				"name": "Jared Stanley",
+				"job": "Second Assistant Director",
+				"department": "Directing",
+				"gender": 2
+			},
+			{
+				"id": 113195,
+				"name": "Guy Bews",
+				"profile_path": "/dWXgP9nazjFlVkKi4vyh9vcBr3v.jpg",
+				"job": "Stunt Coordinator",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1426732,
+				"name": "Alan McCullagh",
+				"job": "Art Direction",
+				"department": "Art"
+			},
+			{
+				"id": 1426739,
+				"name": "Cathy Cowan",
+				"job": "Set Designer",
+				"department": "Art",
+				"gender": 1
+			},
+			{
+				"id": 1426729,
+				"name": "Jason Coxworthy",
+				"job": "Set Decoration",
+				"department": "Art"
+			},
+			{
+				"id": 3875168,
+				"name": "Jared Lowen",
+				"job": "Assistant Set Decoration",
+				"department": "Art"
+			},
+			{
+				"id": 4835029,
+				"name": "Talford Owens",
+				"job": "Leadman",
+				"department": "Art"
+			},
+			{
+				"id": 2725996,
+				"name": "Cindy Kaenel",
+				"job": "Set Decoration Buyer",
+				"department": "Art",
+				"gender": 1
+			},
+			{
+				"id": 3875153,
+				"name": "Kevin Corey",
+				"job": "Set Decoration Buyer",
+				"department": "Art"
+			},
+			{
+				"id": 6696346,
+				"name": "Cindy Ferguson",
+				"job": "Set Decoration Buyer",
+				"department": "Art"
+			},
+			{
+				"id": 3875173,
+				"name": "Jeff Bodie",
+				"job": "On Set Dresser",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 2142698,
+				"name": "Jack Crowells",
+				"job": "Set Dresser",
+				"department": "Art"
+			},
+			{
+				"id": 6696348,
+				"name": "Donovan Fuerstenberg",
+				"job": "Set Dresser",
+				"department": "Art"
+			},
+			{
+				"id": 6696350,
+				"name": "Tanea Owens",
+				"job": "Set Dresser",
+				"department": "Art"
+			},
+			{
+				"id": 2142659,
+				"name": "Steven Kajorinne",
+				"job": "Set Dresser",
+				"department": "Art"
+			},
+			{
+				"id": 1814771,
+				"name": "Justin Onofriechuk",
+				"job": "Property Master",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 1196043,
+				"name": "Greg Auch",
+				"job": "Assistant Property Master",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 1812679,
+				"name": "Marion Spencer",
+				"job": "Property Buyer",
+				"department": "Art",
+				"gender": 1
+			},
+			{
+				"id": 1807545,
+				"name": "Tim Milligan",
+				"job": "\"A\" Camera Operator",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 1744808,
+				"name": "Chris Chow",
+				"job": "\"B\" Camera Operator",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 3875124,
+				"name": "Sherra Bridgewater",
+				"job": "Script Supervisor",
+				"department": "Directing"
+			},
+			{
+				"id": 2947561,
+				"name": "Edward Morris",
+				"job": "First Assistant \"A\" Camera",
+				"department": "Camera"
+			},
+			{
+				"id": 1814846,
+				"name": "Luke Towers",
+				"job": "First Assistant \"B\" Camera",
+				"department": "Camera"
+			},
+			{
+				"id": 2085601,
+				"name": "Meghan Cosenzo",
+				"job": "Second Assistant \"A\" Camera",
+				"department": "Camera"
+			},
+			{
+				"id": 4308630,
+				"name": "Kyle E. Robb",
+				"job": "Second Assistant \"B\" Camera",
+				"department": "Camera"
+			},
+			{
+				"id": 5847729,
+				"name": "Jaegar Jags Hartwig",
+				"job": "Camera Trainee",
+				"department": "Camera"
+			},
+			{
+				"id": 1814757,
+				"name": "Arjay Joly",
+				"job": "Boom Operator",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1447627,
+				"name": "Martin Keough",
+				"job": "Gaffer",
+				"department": "Lighting"
+			},
+			{
+				"id": 2030413,
+				"name": "Amelia Doescher",
+				"job": "Best Boy Electrician",
+				"department": "Lighting"
+			},
+			{
+				"id": 2125334,
+				"name": "Sean Badun",
+				"job": "Rigging Gaffer",
+				"department": "Lighting",
+				"gender": 2
+			},
+			{
+				"id": 2262795,
+				"name": "Rick D. Schmidt",
+				"job": "Key Grip",
+				"department": "Camera"
+			},
+			{
+				"id": 4587695,
+				"name": "Cameron Howell",
+				"job": "Best Boy Grip",
+				"department": "Camera"
+			},
+			{
+				"id": 1626101,
+				"name": "Mike Markiw",
+				"job": "Production Sound Mixer",
+				"department": "Sound",
+				"gender": 2
+			}
+		]
+	}
+}
