@@ -1,0 +1,101 @@
+{
+	"id": 103540,
+	"name": "Percy Jackson and the Olympians",
+	"fcg_title": "Percy Jackson and the Olympians S03",
+	"original_language": "en",
+	"genres": [
+		{
+			"id": 10759,
+			"name": "Action \u0026 Adventure"
+		},
+		{
+			"id": 10765,
+			"name": "Sci-Fi \u0026 Fantasy"
+		},
+		{
+			"id": 18,
+			"name": "Drama"
+		},
+		{
+			"id": 10751,
+			"name": "Family"
+		}
+	],
+	"overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+	"backdrop_path": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+	"poster_path": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+	"credits": {
+		"cast": [
+			{
+				"id": 2867506,
+				"order": 0,
+				"name": "Walker Scobell",
+				"profile_path": "/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg",
+				"character": "Percy Jackson",
+				"gender": 2
+			},
+			{
+				"id": 1438277,
+				"order": 1,
+				"name": "Leah Sava Jeffries",
+				"profile_path": "/gzqJyI41M2a3BLroh4sLEmi3GfE.jpg",
+				"character": "Annabeth Chase",
+				"gender": 1
+			},
+			{
+				"id": 2426324,
+				"order": 2,
+				"name": "Aryan Simhadri",
+				"profile_path": "/sK32LsmxWLeLGqcN7WojSjVfMp5.jpg",
+				"character": "Grover Underwood",
+				"gender": 2
+			},
+			{
+				"id": 2438219,
+				"order": 3,
+				"name": "Charlie Bushnell",
+				"profile_path": "/msxgfKUvJsOb2ZxSbMdYzLcQAcM.jpg",
+				"character": "Luke Castellan",
+				"gender": 2
+			},
+			{
+				"id": 1996906,
+				"order": 6,
+				"name": "Tamara Smart",
+				"profile_path": "/nAtAApI6VJ6hlE8ND0qcrX4UoZv.jpg",
+				"character": "Thalia Grace",
+				"gender": 1
+			},
+			{
+				"id": 4901852,
+				"order": 7,
+				"name": "Levi Chrisopulos",
+				"profile_path": "/nwH46MJddwyGKDcQaZtReohjp0S.jpg",
+				"character": "Nico di Angelo",
+				"gender": 2
+			}
+		],
+		"crew": [
+			{
+				"id": 1917282,
+				"name": "Amanda Newby",
+				"job": "Visual Effects Producer",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 43615,
+				"name": "Erik Henry",
+				"job": "Visual Effects Supervisor",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 1796238,
+				"name": "Matt Robken",
+				"job": "Visual Effects Producer",
+				"department": "Visual Effects",
+				"gender": 2
+			}
+		]
+	}
+}

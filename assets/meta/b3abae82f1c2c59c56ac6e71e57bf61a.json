@@ -1,0 +1,1771 @@
+{
+	"id": 1280115,
+	"title": "Way of the Warrior Kid",
+	"fcg_title": "Way of the Warrior Kid",
+	"original_title": "Way of the Warrior Kid",
+	"original_language": "en",
+	"genres": [
+		{
+			"id": 18,
+			"name": "Drama"
+		}
+	],
+	"overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
+	"backdrop_path": "/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+	"poster_path": "/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+	"release_date": "2026-11-24",
+	"credits": {
+		"cast": [
+			{
+				"id": 73457,
+				"order": 0,
+				"name": "Chris Pratt",
+				"profile_path": "/cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg",
+				"character": "Jake",
+				"gender": 2
+			},
+			{
+				"id": 3232669,
+				"order": 1,
+				"name": "Jude Hill",
+				"profile_path": "/z7ESB0eBhq8jn3AgqbCPoaa9bOJ.jpg",
+				"character": "Marc",
+				"gender": 2
+			},
+			{
+				"id": 1817,
+				"order": 2,
+				"name": "Linda Cardellini",
+				"profile_path": "/bcycvynDprC1rrhBNrnBjn5uOUd.jpg",
+				"character": "Sarah",
+				"gender": 1
+			},
+			{
+				"id": 4137457,
+				"order": 3,
+				"name": "Jocko Willink",
+				"profile_path": "/frJ5tcvtQCUFLD6HD49C3Y5rY8J.jpg",
+				"character": "Coach Adam",
+				"gender": 2
+			},
+			{
+				"id": 2822796,
+				"order": 4,
+				"name": "Ava Torres",
+				"profile_path": "/yc0M1jojP4lIbOZ4uVA7CDyJ848.jpg",
+				"character": "Nora",
+				"gender": 1
+			},
+			{
+				"id": 4923539,
+				"order": 5,
+				"name": "Levi McConaughey",
+				"profile_path": "/xx8gjuqVsMnyhXqWdyqACU1WDel.jpg",
+				"character": "Kenny",
+				"gender": 2
+			},
+			{
+				"id": 187637,
+				"order": 6,
+				"name": "Darien Sills-Evans",
+				"profile_path": "/znJf3vMSu2uVdlv2de4F4NU08KH.jpg",
+				"character": "Commander Barnes",
+				"gender": 2
+			},
+			{
+				"id": 1602552,
+				"order": 7,
+				"name": "Carl McDowell",
+				"profile_path": "/rQHw5oMkxmwWSqFxYyiZddVdwXv.jpg",
+				"character": "Principal Lanzetta",
+				"gender": 2
+			},
+			{
+				"id": 1254635,
+				"order": 8,
+				"name": "Parker Young",
+				"profile_path": "/wrBquz08tLT4GpG30JBOvfTVy93.jpg",
+				"character": "Kyle",
+				"gender": 2
+			},
+			{
+				"id": 5014159,
+				"order": 9,
+				"name": "Arlan Ruf",
+				"profile_path": "/bfLIC3qDeV5Jyzm9n2c02BjUiel.jpg",
+				"character": "Logan",
+				"gender": 2
+			},
+			{
+				"id": 4044214,
+				"order": 10,
+				"name": "Ellis Hobbs IV",
+				"profile_path": "/kLJfvOncA6w4TITCAp4TGaSpBNe.jpg",
+				"character": "Finn",
+				"gender": 2
+			},
+			{
+				"id": 1668155,
+				"order": 11,
+				"name": "Ryan Haake",
+				"profile_path": "/jMpFJIjEN0hq0r9dAHZ7PSLu6qr.jpg",
+				"character": "Seal Ronnie",
+				"gender": 2
+			},
+			{
+				"id": 5558449,
+				"order": 12,
+				"name": "George Shinn III",
+				"profile_path": "/cp9Gypo2swAx1oux9DDEPoiekbN.jpg",
+				"character": "Navy Doctor",
+				"gender": 2
+			},
+			{
+				"id": 111681,
+				"order": 13,
+				"name": "Jason Rogel",
+				"profile_path": "/ovEb11Bf7mOep29LdhRlDR63Z7f.jpg",
+				"character": "Coach Barletta",
+				"gender": 2
+			},
+			{
+				"id": 2585597,
+				"order": 14,
+				"name": "Austin Boyce",
+				"profile_path": "/iSwiTN7FHHyvEBOPe7YzLdOhd7w.jpg",
+				"character": "Naval Physical Therapist",
+				"gender": 1
+			},
+			{
+				"id": 95638,
+				"order": 15,
+				"name": "John Pyper-Ferguson",
+				"profile_path": "/2IYFYfH67yG1UGedH49BYjigMe.jpg",
+				"character": "Kenny's Dad",
+				"gender": 2
+			},
+			{
+				"id": 131735,
+				"order": 16,
+				"name": "Myles Cranford",
+				"profile_path": "/dyfLRUvtAAZOLta3UfdMCWE982O.jpg",
+				"character": "Elderly Husband",
+				"gender": 2
+			},
+			{
+				"id": 1068095,
+				"order": 17,
+				"name": "Maia",
+				"profile_path": "/pKkb6WmKklKOHhPUfl27I7zJR1d.jpg",
+				"character": "Elderly Wife",
+				"gender": 1
+			},
+			{
+				"id": 1228868,
+				"order": 18,
+				"name": "Lisa McRee",
+				"profile_path": "/79nDHM3cCn8cjF2KcnSHqBFz7s8.jpg",
+				"character": "Newscaster",
+				"gender": 1
+			},
+			{
+				"id": 935578,
+				"order": 19,
+				"name": "Tony Pyle",
+				"profile_path": "/tZqendw3J4l7331MTDCP9uD820M.jpg",
+				"character": "Nora's Dad",
+				"gender": 2
+			},
+			{
+				"id": 6698335,
+				"order": 20,
+				"name": "Rana Willink",
+				"character": "Coach Rana",
+				"gender": 1
+			},
+			{
+				"id": 1810601,
+				"order": 21,
+				"name": "Lily Villegas",
+				"profile_path": "/yMMZMnd9JCqVywgmpJ4dVxSawnK.jpg",
+				"character": "Girl on Bus",
+				"gender": 1
+			},
+			{
+				"id": 6698340,
+				"order": 22,
+				"name": "Marc Chason Ner Jr.",
+				"profile_path": "/kQYW5CcI3pdQ5QYBFzHUE4UKfKw.jpg",
+				"character": "MMA Kid",
+				"gender": 2
+			},
+			{
+				"id": 4632612,
+				"order": 23,
+				"name": "Trinity Lee Shirley",
+				"profile_path": "/3wFXbfy4328Yal4f9g2pKqeZvgs.jpg",
+				"character": "Student",
+				"gender": 1
+			},
+			{
+				"id": 1317899,
+				"order": 24,
+				"name": "Delon de Metz",
+				"profile_path": "/fpCaPvVJ5XWiL9PsZNYkcb4lHc4.jpg",
+				"character": "Levi",
+				"gender": 2
+			},
+			{
+				"id": 50773,
+				"order": 25,
+				"name": "Lauren Ash",
+				"profile_path": "/epqqdgixhKhCzDs8Vb6bmoQJtDN.jpg",
+				"character": "Clothing Store Assistant",
+				"gender": 1
+			},
+			{
+				"id": 6698346,
+				"order": 26,
+				"name": "Mia Trella",
+				"character": "Bus Kid",
+				"gender": 1
+			},
+			{
+				"id": 6698347,
+				"order": 27,
+				"name": "Breezy Mulan",
+				"character": "Bus Kid",
+				"gender": 1
+			},
+			{
+				"id": 5819940,
+				"order": 28,
+				"name": "Mabel Lowe",
+				"character": "Bus Kid",
+				"gender": 1
+			},
+			{
+				"id": 6698348,
+				"order": 29,
+				"name": "Fiona Lowe",
+				"character": "Bus Kid",
+				"gender": 1
+			},
+			{
+				"id": 1977437,
+				"order": 30,
+				"name": "Tina Alexis Allen",
+				"profile_path": "/54m7j4CUIyjf05Wcowh5MN8K09U.jpg",
+				"character": "Emergency Dispatcher",
+				"gender": 1
+			},
+			{
+				"id": 2128127,
+				"order": 31,
+				"name": "Monib Abhat",
+				"profile_path": "/pxpDoJBaRAKHplTIFzTOuBdZ4JW.jpg",
+				"character": "Helicopter Pilot",
+				"gender": 2
+			}
+		],
+		"crew": [
+			{
+				"id": 36425,
+				"name": "McG",
+				"profile_path": "/sEcoHVCqc2IrJkxgixGHrDytsyd.jpg",
+				"job": "Director",
+				"department": "Directing",
+				"gender": 2
+			},
+			{
+				"id": 1444045,
+				"name": "Will Staples",
+				"profile_path": "/dGeodIOMchqsPeebIwfWYBuCZVf.jpg",
+				"job": "Screenplay",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 4137457,
+				"name": "Jocko Willink",
+				"profile_path": "/frJ5tcvtQCUFLD6HD49C3Y5rY8J.jpg",
+				"job": "Novel",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 73457,
+				"name": "Chris Pratt",
+				"profile_path": "/cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 2022017,
+				"name": "Ben Everard",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 58433,
+				"name": "David Ellison",
+				"profile_path": "/gaT9cIEJPm7nWxpJyZWMy4Ayv6y.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 4137457,
+				"name": "Jocko Willink",
+				"profile_path": "/frJ5tcvtQCUFLD6HD49C3Y5rY8J.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 56737,
+				"name": "Don Granger",
+				"profile_path": "/xoNLvv80bmhqGs8o4u03ZIE3EgT.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 29018,
+				"name": "Dana Goldberg",
+				"profile_path": "/AtiT0HTrrrvVVjZgOXpxKxVFyAb.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 964768,
+				"name": "Mary Viola",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 36425,
+				"name": "McG",
+				"profile_path": "/sEcoHVCqc2IrJkxgixGHrDytsyd.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 57126,
+				"name": "Shane Hurlbut",
+				"profile_path": "/diwNBn4l3WttObCd1Dizbjmx3Ty.jpg",
+				"job": "Director of Photography",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 990955,
+				"name": "Bruce Wayne Gillies",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1444045,
+				"name": "Will Staples",
+				"profile_path": "/dGeodIOMchqsPeebIwfWYBuCZVf.jpg",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1404093,
+				"name": "Steven Bello",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1631516,
+				"name": "Cliff Lanning",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1631516,
+				"name": "Cliff Lanning",
+				"job": "First Assistant Director",
+				"department": "Directing",
+				"gender": 2
+			},
+			{
+				"id": 57769,
+				"name": "Peter S. Elliot",
+				"profile_path": "/duowPY21fzKWX1YNy39eHw200fc.jpg",
+				"job": "Editor",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 2657888,
+				"name": "David Hodgins",
+				"job": "Visual Effects Supervisor",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 1395452,
+				"name": "David P.I. James",
+				"job": "Visual Effects Producer",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 1531524,
+				"name": "Laurent Gillet",
+				"job": "Visual Effects Supervisor",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 961165,
+				"name": "Kim Davis-Wagner",
+				"job": "Casting",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 6959,
+				"name": "Justine Arteta",
+				"job": "Casting",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 2029985,
+				"name": "Rob Lowry",
+				"profile_path": "/aH0HZOyOlGCkGwHmNLm1UdF1n7A.jpg",
+				"job": "Music Supervisor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 16368,
+				"name": "Steven Price",
+				"profile_path": "/mlxbYKZv6PCTojJ3T7SHYZBWHV0.jpg",
+				"job": "Original Music Composer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 46589,
+				"name": "Mary Claire Hannan",
+				"profile_path": "/po5EDrudtAYk9azlv8Zkku7R3wU.jpg",
+				"job": "Costume Design",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 19863,
+				"name": "Patrick M. Sullivan Jr.",
+				"job": "Production Design",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 4992334,
+				"name": "Robbie Chernow",
+				"job": "Co-Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 2322334,
+				"name": "Max King",
+				"job": "Co-Producer",
+				"department": "Production"
+			},
+			{
+				"id": 990955,
+				"name": "Bruce Wayne Gillies",
+				"job": "Unit Production Manager",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 2488166,
+				"name": "Dixon McPhillips",
+				"job": "Second Assistant Director",
+				"department": "Directing"
+			},
+			{
+				"id": 200402,
+				"name": "Tim Trella",
+				"profile_path": "/bzgr1RT7gmO75s3b2QGOfEcBJff.jpg",
+				"job": "Stunt Coordinator",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 200402,
+				"name": "Tim Trella",
+				"profile_path": "/bzgr1RT7gmO75s3b2QGOfEcBJff.jpg",
+				"job": "Second Unit Director",
+				"department": "Directing",
+				"gender": 2
+			},
+			{
+				"id": 3923967,
+				"name": "Shelby Murphy",
+				"job": "Production Supervisor",
+				"department": "Production"
+			},
+			{
+				"id": 1759263,
+				"name": "Jasmine Marie Alhambra",
+				"job": "Other",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 210312,
+				"name": "Antal Kalik",
+				"profile_path": "/aMlTlsltEhMwXaFBwykevBUnjjc.jpg",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 2161465,
+				"name": "Juliana Potter",
+				"profile_path": "/iHF62sWKxyWXbwArmO9r7nkrbRB.jpg",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 1
+			},
+			{
+				"id": 1931793,
+				"name": "Richie Parker",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 2560300,
+				"name": "Vanessa Zamarripa",
+				"profile_path": "/wxGSsJ53bQPVOG3JRjlCSVrxHPs.jpg",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 1
+			},
+			{
+				"id": 5730763,
+				"name": "Dayton Hughes",
+				"profile_path": "/4CaHOVCrN4c0CqOxEAr0DGUY1Zy.jpg",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 4005059,
+				"name": "Trevor Morgan",
+				"profile_path": "/cIjXv4n50fsntt705cxAGtj39tt.jpg",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 2298993,
+				"name": "Richard C. Taylor",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 9436,
+				"name": "Kenny Alexander",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 5008463,
+				"name": "Chase Rivera",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 6698363,
+				"name": "Erik Callagy",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 2521250,
+				"name": "David Paul Olsen",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 159936,
+				"name": "Shawn Patrick Lane",
+				"profile_path": "/dupOA3hikMOmA8LC362u3UUtRdv.jpg",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 2255717,
+				"name": "Ryan Gray",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1488386,
+				"name": "Dustin Courtney",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 134979,
+				"name": "Bobby Talbert",
+				"profile_path": "/pT3On0i5Cw4O9qjHpwbcQtbzwcV.jpg",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1209419,
+				"name": "Tim Rigby",
+				"profile_path": "/5ckhBJzA3MNxGPDSWytTKrdm26M.jpg",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1758241,
+				"name": "Bill Leaman",
+				"profile_path": "/wpq02sSTNgdhbK4FXt8YLkEZJPa.jpg",
+				"job": "Stunts",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1463675,
+				"name": "Mike Majesky",
+				"job": "Stunts",
+				"department": "Crew"
+			},
+			{
+				"id": 1516734,
+				"name": "KC Monnie",
+				"profile_path": "/mSj3JATOM9AjHOw4VeGVrBbmk4A.jpg",
+				"job": "Choreographer",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1779572,
+				"name": "Kevin LaRosa Jr.",
+				"job": "Aerial Coordinator",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1779572,
+				"name": "Kevin LaRosa Jr.",
+				"job": "Pilot",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1424177,
+				"name": "Michael FitzMaurice",
+				"job": "Aerial Director of Photography",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 1736215,
+				"name": "Matthew H. O'Connor",
+				"job": "Marine Coordinator",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 3203271,
+				"name": "Cyrus Mojibi",
+				"job": "Co-Producer",
+				"department": "Production"
+			},
+			{
+				"id": 3545807,
+				"name": "Patrick Wade",
+				"job": "Co-Producer",
+				"department": "Production"
+			},
+			{
+				"id": 1644469,
+				"name": "John Dietrick",
+				"job": "Additional Editor",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 1417514,
+				"name": "Michael Babcock",
+				"job": "Supervising Sound Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1417514,
+				"name": "Michael Babcock",
+				"job": "Sound Re-Recording Mixer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1418431,
+				"name": "Katie Halliday",
+				"job": "Supervising Sound Editor",
+				"department": "Sound",
+				"gender": 1
+			},
+			{
+				"id": 14040,
+				"name": "Dan Olexiewicz",
+				"job": "Supervising Art Director",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 2391226,
+				"name": "Stefan Gesek",
+				"job": "Art Direction",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 2217651,
+				"name": "Christopher Carlson",
+				"job": "Set Decoration",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 1821123,
+				"name": "Susan Chooljian",
+				"job": "Assistant Set Decoration",
+				"department": "Art",
+				"gender": 1
+			},
+			{
+				"id": 3119240,
+				"name": "Colin Sieburgh",
+				"job": "Set Designer",
+				"department": "Art"
+			},
+			{
+				"id": 3369660,
+				"name": "Jaime Salazar",
+				"job": "Set Designer",
+				"department": "Art"
+			},
+			{
+				"id": 6698403,
+				"name": "Wendy Stokes",
+				"job": "Graphic Designer",
+				"department": "Art",
+				"gender": 1
+			},
+			{
+				"id": 1387216,
+				"name": "David Lombard",
+				"job": "Leadman",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 6698404,
+				"name": "Benjamin Galeazzi",
+				"job": "Set Dresser",
+				"department": "Art"
+			},
+			{
+				"id": 1452648,
+				"name": "David Hernandez",
+				"job": "Set Dresser",
+				"department": "Art"
+			},
+			{
+				"id": 2398562,
+				"name": "Michael Rixon",
+				"job": "Set Dresser",
+				"department": "Art"
+			},
+			{
+				"id": 3493402,
+				"name": "Paul Mitchell",
+				"job": "Set Dresser",
+				"department": "Art"
+			},
+			{
+				"id": 2619869,
+				"name": "Steve MacMillin",
+				"job": "Set Dresser",
+				"department": "Art"
+			},
+			{
+				"id": 1662324,
+				"name": "Jeff Hay",
+				"job": "Set Dresser",
+				"department": "Art"
+			},
+			{
+				"id": 6698406,
+				"name": "Joshua T. Simpson",
+				"job": "On Set Dresser",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 2
+			},
+			{
+				"id": 2263341,
+				"name": "Derrick Lavigne",
+				"job": "On Set Dresser",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 935491,
+				"name": "Cindy M. Ichikawa",
+				"job": "Art Department Coordinator",
+				"department": "Art",
+				"gender": 1
+			},
+			{
+				"id": 2541798,
+				"name": "Shaun Young",
+				"job": "Set Decorating Coordinator",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 1703013,
+				"name": "Mick Cummings",
+				"job": "Set Decoration Buyer",
+				"department": "Art"
+			},
+			{
+				"id": 62772,
+				"name": "Adolfo Martínez Pérez",
+				"profile_path": "/fQwQxAWfN6ScECHl8YsKHIJk9IM.jpg",
+				"job": "Storyboard Artist",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 2893556,
+				"name": "Bill Thompson",
+				"job": "Storyboard Artist",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 1844662,
+				"name": "Sam Tung",
+				"job": "Storyboard Artist",
+				"department": "Art"
+			},
+			{
+				"id": 91912,
+				"name": "John Skotchdopole",
+				"job": "\"A\" Camera Operator",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 1537509,
+				"name": "E.J. Misisco",
+				"job": "First Assistant \"A\" Camera",
+				"department": "Camera"
+			},
+			{
+				"id": 6023250,
+				"name": "Jeff Wright",
+				"job": "Second Assistant \"A\" Camera",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 3272153,
+				"name": "Jason Robbins",
+				"job": "\"B\" Camera Operator",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 1565672,
+				"name": "Paul Santoni",
+				"job": "First Assistant \"B\" Camera",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 2076902,
+				"name": "Greg Kurtz",
+				"job": "Second Assistant \"B\" Camera",
+				"department": "Camera"
+			},
+			{
+				"id": 4727013,
+				"name": "Matthew Love",
+				"job": "Digital Imaging Technician",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 1367495,
+				"name": "Anthony Ortiz",
+				"job": "Production Sound Mixer",
+				"department": "Sound"
+			},
+			{
+				"id": 2097321,
+				"name": "Dirk Stout",
+				"job": "Boom Operator",
+				"department": "Sound"
+			},
+			{
+				"id": 1389138,
+				"name": "Jody Blose",
+				"job": "Script Supervisor",
+				"department": "Directing"
+			},
+			{
+				"id": 2025799,
+				"name": "Lillian Dawson Bain",
+				"job": "First Assistant Editor",
+				"department": "Editing",
+				"gender": 1
+			},
+			{
+				"id": 1447612,
+				"name": "Tom Barrett",
+				"job": "Visual Effects Editor",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 2322334,
+				"name": "Max King",
+				"job": "Post Production Supervisor",
+				"department": "Crew"
+			},
+			{
+				"id": 6698415,
+				"name": "Cathryn Cheek",
+				"job": "Post Production Coordinator",
+				"department": "Production"
+			},
+			{
+				"id": 3172543,
+				"name": "Djochoua Belovarski",
+				"job": "Visual Effects Production Manager",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 3566857,
+				"name": "Thomas Sigurdsson",
+				"job": "Chief Lighting Technician",
+				"department": "Lighting"
+			},
+			{
+				"id": 2672393,
+				"name": "Vince Young",
+				"job": "Assistant Chief Lighting Technician",
+				"department": "Lighting"
+			},
+			{
+				"id": 2928662,
+				"name": "Patrick Mattes",
+				"job": "Lighting Programmer",
+				"department": "Lighting"
+			},
+			{
+				"id": 6698923,
+				"name": "Kai Kirsch",
+				"job": "Visual Effects Coordinator",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 6698924,
+				"name": "Jeffrey Miller",
+				"job": "Visual Effects Coordinator",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 4771452,
+				"name": "Logan Nowicki",
+				"job": "Visual Effects Coordinator",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 3306454,
+				"name": "Brendan Riel",
+				"job": "First Company Grip",
+				"department": "Camera"
+			},
+			{
+				"id": 2233874,
+				"name": "Josh Smith",
+				"job": "Second Company Grip",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 6698949,
+				"name": "Connor Colby",
+				"job": "Grip",
+				"department": "Camera"
+			},
+			{
+				"id": 6698951,
+				"name": "Jeff Baker",
+				"job": "Grip",
+				"department": "Camera"
+			},
+			{
+				"id": 3766209,
+				"name": "Logan Alesso",
+				"job": "Grip",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 3688037,
+				"name": "Vic Roca",
+				"job": "Grip",
+				"department": "Camera"
+			},
+			{
+				"id": 6698952,
+				"name": "Blake Leidholdt",
+				"job": "Rigging Grip",
+				"department": "Lighting"
+			},
+			{
+				"id": 6698953,
+				"name": "Maxwell Nua",
+				"job": "Rigging Grip",
+				"department": "Lighting"
+			},
+			{
+				"id": 3108607,
+				"name": "Scott McGeo",
+				"job": "Rigging Grip",
+				"department": "Lighting",
+				"gender": 2
+			},
+			{
+				"id": 6698954,
+				"name": "Shane Smith",
+				"job": "Rigging Grip",
+				"department": "Lighting"
+			},
+			{
+				"id": 2079493,
+				"name": "Brian Benavides",
+				"job": "Construction Coordinator",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 4307351,
+				"name": "Matt Pollock",
+				"job": "Construction Foreman",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 6698960,
+				"name": "Bryan Tada",
+				"job": "Propmaker",
+				"department": "Crew"
+			},
+			{
+				"id": 6698962,
+				"name": "Erik Bagileo",
+				"job": "Propmaker",
+				"department": "Crew"
+			},
+			{
+				"id": 6698964,
+				"name": "Lori Benavides",
+				"job": "Propmaker",
+				"department": "Crew"
+			},
+			{
+				"id": 6698965,
+				"name": "Aubree Benavides",
+				"job": "Sculptor",
+				"department": "Art"
+			},
+			{
+				"id": 6698966,
+				"name": "Jennifer Imes",
+				"job": "Sculptor",
+				"department": "Art",
+				"gender": 1
+			},
+			{
+				"id": 3751248,
+				"name": "Vinnie Jae",
+				"job": "Standby Painter",
+				"department": "Art"
+			},
+			{
+				"id": 1472784,
+				"name": "Brendon O'Dell",
+				"job": "Special Effects Supervisor",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 1399090,
+				"name": "Frank Iudica",
+				"job": "Special Effects Coordinator",
+				"department": "Crew"
+			},
+			{
+				"id": 2533599,
+				"name": "Christopher Kusiak",
+				"job": "Location Manager",
+				"department": "Production"
+			},
+			{
+				"id": 6698993,
+				"name": "Bryan J. Shaw",
+				"job": "Assistant Location Manager",
+				"department": "Production"
+			},
+			{
+				"id": 6698994,
+				"name": "Jesus Rolon",
+				"job": "Assistant Location Manager",
+				"department": "Production"
+			},
+			{
+				"id": 6698996,
+				"name": "Paul Robinson",
+				"job": "Assistant Location Manager",
+				"department": "Production"
+			},
+			{
+				"id": 1571749,
+				"name": "Erick Garibay",
+				"job": "Property Master",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 2718040,
+				"name": "Brittany Brenner",
+				"job": "Assistant Property Master",
+				"department": "Art"
+			},
+			{
+				"id": 2134148,
+				"name": "Aileen Abercrombie",
+				"job": "Assistant Costume Designer",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 1432045,
+				"name": "Matt Chase",
+				"job": "Costume Supervisor",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 1759741,
+				"name": "Carol Quiroz",
+				"job": "Key Costumer",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 1418406,
+				"name": "Susan Strubel",
+				"job": "Costumer",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 6699019,
+				"name": "Ian M. Little",
+				"job": "Costumer",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 1149653,
+				"name": "Andi Wells",
+				"job": "Costumer",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 6699020,
+				"name": "Will Singleton",
+				"job": "Costumer",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 2168096,
+				"name": "Michael Sloan",
+				"job": "Tailor",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 6699021,
+				"name": "Marissa Tiffany",
+				"job": "Costume Coordinator",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 2826282,
+				"name": "Tyson Fountaine",
+				"job": "Makeup Department Head",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 2
+			},
+			{
+				"id": 1408174,
+				"name": "Gage Hubbard",
+				"profile_path": "/dD64Z7wS0WImeB91QSXEmfWNG8a.jpg",
+				"job": "Other",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 2
+			},
+			{
+				"id": 1457832,
+				"name": "Heather Cummings",
+				"job": "Makeup Artist",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 3067941,
+				"name": "Tonia Green",
+				"job": "Makeup Artist",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 1372835,
+				"name": "Ken Niederbaumer",
+				"job": "Makeup Artist",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 2
+			},
+			{
+				"id": 3389520,
+				"name": "Carla Gentry Osorio",
+				"job": "Hair Department Head",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 2420166,
+				"name": "Nani Casillas",
+				"job": "Other",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 2688283,
+				"name": "Tania Kahale",
+				"job": "Hairstylist",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 2071756,
+				"name": "Hailey Oltman",
+				"job": "Second Second Assistant Director",
+				"department": "Directing",
+				"gender": 1
+			},
+			{
+				"id": 1543197,
+				"name": "Michelle Diamantides",
+				"job": "Hairstylist",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 1316003,
+				"name": "Jane Galli",
+				"job": "Makeup Artist",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 1670762,
+				"name": "Brian Barela",
+				"job": "Costumer",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 2
+			},
+			{
+				"id": 2758170,
+				"name": "Rebecca DiFillippo",
+				"job": "Production Coordinator",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 6699027,
+				"name": "Felix Eriksson",
+				"job": "Assistant Production Coordinator",
+				"department": "Production"
+			},
+			{
+				"id": 3322978,
+				"name": "Armando Tomas Mulato",
+				"job": "Travel Coordinator",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 5071183,
+				"name": "Jason Quan",
+				"job": "Production Secretary",
+				"department": "Production"
+			},
+			{
+				"id": 1857754,
+				"name": "Jane Flowers",
+				"job": "Casting Associate",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 5597036,
+				"name": "Ginelle Boyer",
+				"job": "Casting Assistant",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1492646,
+				"name": "Sande Alessi",
+				"job": "Background Casting Director",
+				"department": "Production"
+			},
+			{
+				"id": 2052477,
+				"name": "Shayne Hartigan",
+				"profile_path": "/nS8PyufxmoZFS3JgQmNb1HqNtee.jpg",
+				"job": "Background Casting Director",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 6699382,
+				"name": "Andrea Mendoza",
+				"profile_path": "/5y7bKHYOwMzZgMJG5gmKDvytzHp.jpg",
+				"job": "Background Casting Director",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1561797,
+				"name": "Ashley Lambert",
+				"profile_path": "/ucsdNz1pdVWwRFwf4dtjfaXE8nR.jpg",
+				"job": "ADR Voice Casting",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1444033,
+				"name": "Ranjani Brow",
+				"profile_path": "/zvhcwnrvDpa4iZGgdKgQ8GWdYJI.jpg",
+				"job": "ADR Voice Casting",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1579386,
+				"name": "Brian Douglas",
+				"job": "Still Photographer",
+				"department": "Camera"
+			},
+			{
+				"id": 1424185,
+				"name": "Claire Raskind",
+				"job": "Unit Publicist",
+				"department": "Crew",
+				"gender": 1
+			},
+			{
+				"id": 2215693,
+				"name": "Jennifer P. Luther",
+				"job": "Production Accountant",
+				"department": "Production"
+			},
+			{
+				"id": 6416827,
+				"name": "Janice Fung",
+				"job": "First Assistant Accountant",
+				"department": "Production"
+			},
+			{
+				"id": 2150470,
+				"name": "Wayne T. Silva",
+				"job": "Payroll Accountant",
+				"department": "Production"
+			},
+			{
+				"id": 6416835,
+				"name": "Abbas J. Esrafili",
+				"job": "Second Assistant Accountant",
+				"department": "Production"
+			},
+			{
+				"id": 6416832,
+				"name": "Francisco Altamirano",
+				"job": "Second Assistant Accountant",
+				"department": "Production"
+			},
+			{
+				"id": 6416834,
+				"name": "Jake Baker",
+				"job": "Second Assistant Accountant",
+				"department": "Production"
+			},
+			{
+				"id": 6699385,
+				"name": "Kelly McCrossan",
+				"job": "Post Production Accountant",
+				"department": "Production"
+			},
+			{
+				"id": 6699387,
+				"name": "Nicholas Marell",
+				"job": "Legal Services",
+				"department": "Crew"
+			},
+			{
+				"id": 1380479,
+				"name": "Jeremy Peirson",
+				"job": "Sound Re-Recording Mixer",
+				"department": "Sound"
+			},
+			{
+				"id": 548443,
+				"name": "Branden Spencer",
+				"job": "Supervising Dialogue Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 548443,
+				"name": "Branden Spencer",
+				"job": "Supervising ADR Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1537498,
+				"name": "Jason George",
+				"profile_path": "/zSpk6RfnJ5XgJzETI5c3KyDiCRf.jpg",
+				"job": "Dialogue Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 2097320,
+				"name": "Emma Present",
+				"job": "Dialogue Editor",
+				"department": "Sound",
+				"gender": 1
+			},
+			{
+				"id": 2874122,
+				"name": "Nolan McNaughton",
+				"job": "Sound Effects Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 2871391,
+				"name": "Russell Topal",
+				"job": "Sound Effects Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1417516,
+				"name": "Jeff Sawyer",
+				"job": "Sound Effects Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1688609,
+				"name": "Ryan Juggler",
+				"job": "Assistant Sound Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 2554193,
+				"name": "Beso Kacharava",
+				"job": "Other",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 2812726,
+				"name": "Biko Gogaladze",
+				"profile_path": "/3HIfFk8EeNroVfxvNTTlSufs2SR.jpg",
+				"job": "Other",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 4047645,
+				"name": "Tornike Dzidzikashvili",
+				"job": "Foley Artist",
+				"department": "Sound"
+			},
+			{
+				"id": 4051694,
+				"name": "Salome Maisuradze",
+				"job": "Foley Mixer",
+				"department": "Sound"
+			},
+			{
+				"id": 3161664,
+				"name": "Alexander Sanikidze",
+				"job": "Foley Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 4104835,
+				"name": "Dachi Abesalashvili",
+				"job": "Foley Editor",
+				"department": "Sound"
+			},
+			{
+				"id": 3666560,
+				"name": "Tina Babakishvili",
+				"job": "Other",
+				"department": "Sound",
+				"gender": 1
+			},
+			{
+				"id": 1548942,
+				"name": "David Butterworth",
+				"job": "Orchestrator",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1605893,
+				"name": "Geoff Alexander",
+				"job": "Conductor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1349079,
+				"name": "John Barrett",
+				"job": "Scoring Mixer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 2514926,
+				"name": "Steve Zerweck",
+				"job": "Transportation Coordinator",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 6699395,
+				"name": "Gary Potter",
+				"job": "Transportation Captain",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 3560393,
+				"name": "Jorge Martinez",
+				"job": "Transportation Co-Captain",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 56503,
+				"name": "Andrew Strahorn",
+				"job": "Second Unit Director of Photography",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 6036277,
+				"name": "Suzanne Foster",
+				"job": "Visual Effects Producer",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 1725767,
+				"name": "Daniel Baker",
+				"job": "Visual Effects Production Manager",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 6139827,
+				"name": "Robert Andrew David Frick",
+				"job": "Digital Effects Supervisor",
+				"department": "Crew"
+			},
+			{
+				"id": 1473417,
+				"name": "Ellen Hoffmann",
+				"job": "Animation Supervisor",
+				"department": "Visual Effects",
+				"gender": 1
+			},
+			{
+				"id": 6699397,
+				"name": "Brian Rust",
+				"job": "Compositing Supervisor",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 1937255,
+				"name": "Jeremy Hampton",
+				"job": "Effects Supervisor",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 1637296,
+				"name": "Catherine Westgate",
+				"job": "Visual Effects Producer",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 1316345,
+				"name": "Tom Barber",
+				"job": "Executive Visual Effects Producer",
+				"department": "Crew"
+			},
+			{
+				"id": 5773429,
+				"name": "Gaurav Joshi",
+				"job": "Visual Effects Production Manager",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 2821694,
+				"name": "Megan Moore",
+				"job": "Visual Effects Production Manager",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 2893943,
+				"name": "Jérémie Jutras",
+				"job": "Visual Effects Coordinator",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 6699401,
+				"name": "Natalie Maalouf",
+				"job": "Visual Effects Coordinator",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 5110117,
+				"name": "Tanmay Kadam",
+				"job": "Visual Effects Coordinator",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 6699402,
+				"name": "Anna Carlsson",
+				"job": "Compositing Supervisor",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 2789116,
+				"name": "Nitesh Bhalerao",
+				"job": "Compositing Supervisor",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 2989290,
+				"name": "Benjamin Condy",
+				"job": "CG Supervisor",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 5738965,
+				"name": "John Britto",
+				"profile_path": "/n6TYobsyyLNDOhk3vWcrGhJDeXy.jpg",
+				"job": "Visual Effects Supervisor",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 2708917,
+				"name": "Krishnakant Mishra",
+				"profile_path": "/dfZafofCRD5TogxwfBz0hsyjTP0.jpg",
+				"job": "Visual Effects Supervisor",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 1399314,
+				"name": "Hetal Jain",
+				"job": "Executive Visual Effects Producer",
+				"department": "Crew",
+				"gender": 1
+			},
+			{
+				"id": 4844369,
+				"name": "Rajesh Babu",
+				"job": "Visual Effects Producer",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 6699405,
+				"name": "Ramakrishna Medi",
+				"job": "CG Supervisor",
+				"department": "Crew"
+			},
+			{
+				"id": 6606537,
+				"name": "Shaji Velappan",
+				"job": "Compositing Supervisor",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 62723,
+				"name": "Stefan Sonnenfeld",
+				"job": "Colorist",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 2612396,
+				"name": "Adam Nazarenko",
+				"job": "Additional Colorist",
+				"department": "Editing"
+			}
+		]
+	}
+}
