@@ -1,5 +1,5 @@
 +++
-title = 'Suriya Back Where He Belongs'
+title = 'Suriya: Back Where He Belongs'
 date = 2026-12-01T19:53:56+05:30
 draft = false
 author = "Subha J Rao"
