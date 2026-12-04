@@ -1,0 +1,352 @@
+{
+	"id": 1503283,
+	"title": "Makkal Kaavalan",
+	"fcg_title": "Makkal Kaavalan",
+	"original_title": "மக்கள் காவலன்",
+	"original_language": "ta",
+	"genres": [
+		{
+			"id": 28,
+			"name": "Action"
+		},
+		{
+			"id": 80,
+			"name": "Crime"
+		},
+		{
+			"id": 18,
+			"name": "Drama"
+		}
+	],
+	"overview": "A simple man is determined to live with dignity until a corrupt system leaves him with just two choices: surrender or resist. What begins as one man's struggle for survival grows into something far larger, forcing him to become a leader he never sought to be. As the battle intensifies, the price of resistance mounts, and the line between an ordinary man and a people's hero begins to disappear.",
+	"backdrop_path": "/aT0Wxs6QeILhYHUBRdLi38iPWZX.jpg",
+	"poster_path": "/jJfKOTpZEquF6Z8ETwGMnAdUoug.jpg",
+	"release_date": "2026-12-04",
+	"credits": {
+		"cast": [
+			{
+				"id": 1721513,
+				"order": 0,
+				"name": "Manikandan",
+				"profile_path": "/x54nrbLPVxUaStUt5I2om0WuE6j.jpg",
+				"gender": 2
+			},
+			{
+				"id": 583943,
+				"order": 1,
+				"name": "Vagai Chandrasekar",
+				"profile_path": "/7OLDmzgLHo6XLuzmai32JduTOgt.jpg",
+				"gender": 2
+			},
+			{
+				"id": 2827518,
+				"order": 2,
+				"name": "Divya Sripada",
+				"profile_path": "/itwMN7wesRhWfg4eqIRD2UOoYC6.jpg",
+				"gender": 1
+			},
+			{
+				"id": 2180490,
+				"order": 3,
+				"name": "Unnimaya Prasad",
+				"profile_path": "/jXpNQ9RXPcILATbjZEQjSf3jLEs.jpg",
+				"gender": 1
+			},
+			{
+				"id": 584471,
+				"order": 4,
+				"name": "A. Venkatesh",
+				"profile_path": "/la7CFlGa7UA7kaZ0Iu7fYJk9gDb.jpg",
+				"gender": 2
+			},
+			{
+				"id": 1328271,
+				"order": 5,
+				"name": "R. K. Vijaimurugan",
+				"profile_path": "/nQgPBPVZEcxe1IvBxUTaan770s9.jpg",
+				"gender": 2
+			},
+			{
+				"id": 1811508,
+				"order": 6,
+				"name": "Shanmugam Muthusamy",
+				"profile_path": "/dnpP86PfpnIXMEJAdHfH9M9KJyz.jpg",
+				"gender": 2
+			},
+			{
+				"id": 1382642,
+				"order": 7,
+				"name": "Sabumon Abdusamad",
+				"profile_path": "/mI81jD0mykZh84e0k8X0TPb11Sj.jpg",
+				"gender": 2
+			},
+			{
+				"id": 2668204,
+				"order": 8,
+				"name": "Jenson Dhivakar",
+				"profile_path": "/4QAdVaCP4l1BA39Fc35WwH7mv4T.jpg",
+				"gender": 2
+			},
+			{
+				"id": 1353425,
+				"order": 9,
+				"name": "Lallu Prasath",
+				"profile_path": "/f6TVtddrbG1Qk1brFASrpPehpQh.jpg",
+				"gender": 2
+			},
+			{
+				"id": 1877510,
+				"order": 10,
+				"name": "Gemini Mani"
+			},
+			{
+				"id": 4869824,
+				"order": 11,
+				"name": "Raghu Esakki",
+				"gender": 2
+			}
+		],
+		"crew": [
+			{
+				"id": 1114576,
+				"name": "Pa. Ranjith",
+				"profile_path": "/4wnvpMpX9ZkSQaLj9PysKPIUQNr.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 5875894,
+				"name": "Santhosh Kumar",
+				"job": "Director",
+				"department": "Directing"
+			},
+			{
+				"id": 5875894,
+				"name": "Santhosh Kumar",
+				"job": "Writer",
+				"department": "Writing"
+			},
+			{
+				"id": 2524740,
+				"name": "Aditi Anand",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1009478,
+				"name": "Nivas Prasanna",
+				"profile_path": "/jIxNEB1AzCFf2J8qOhltR1goNfV.jpg",
+				"job": "Original Music Composer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 5711231,
+				"name": "Arul Mosses",
+				"job": "Editor",
+				"department": "Editing"
+			},
+			{
+				"id": 6074866,
+				"name": "Selvarathnam Pratheepan",
+				"job": "Director of Photography",
+				"department": "Camera"
+			},
+			{
+				"id": 1652639,
+				"name": "Anthony Ruban",
+				"job": "Sound Designer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 231358,
+				"name": "Sunil Chainani",
+				"job": "Co-Producer",
+				"department": "Production"
+			},
+			{
+				"id": 5970332,
+				"name": "Franklin V",
+				"job": "Colorist",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 3469186,
+				"name": "Prasoon Garg",
+				"profile_path": "/LOfHqV8BRE4lqrKMd3FdAAxOCU.jpg",
+				"job": "Co-Producer",
+				"department": "Production"
+			},
+			{
+				"id": 1646135,
+				"name": "R. S. Raja",
+				"job": "Still Photographer",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 3116995,
+				"name": "Manind Bedi",
+				"job": "Co-Producer",
+				"department": "Production"
+			},
+			{
+				"id": 1065802,
+				"name": "Vignesh Menon",
+				"job": "Creative Producer",
+				"department": "Writing"
+			},
+			{
+				"id": 5413086,
+				"name": "Sneha Vashist",
+				"job": "Creative Producer",
+				"department": "Writing"
+			},
+			{
+				"id": 5370836,
+				"name": "Rakesh Raghavan",
+				"job": "Executive Producer",
+				"department": "Production"
+			},
+			{
+				"id": 2187140,
+				"name": "Yuvraaj",
+				"job": "Public Relations",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 4428321,
+				"name": "S. Ramachandran",
+				"job": "Makeup Artist",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 1544207,
+				"name": "Don Ashok",
+				"job": "Stunt Coordinator",
+				"department": "Crew"
+			},
+			{
+				"id": 2036368,
+				"name": "Yugabharathi",
+				"profile_path": "/f7pHnk6byEoU02NUaUqLWGGbZOa.jpg",
+				"job": "Lyricist",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 3995650,
+				"name": "Suresh kumar",
+				"job": "Costume Designer",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 1999910,
+				"name": "M. Mohammed Subier",
+				"job": "Costumer",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 5714701,
+				"name": "SM Pravinbalu",
+				"job": "Production Manager",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 6698917,
+				"name": "Jothi Kanna",
+				"job": "Lyricist",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 1009478,
+				"name": "Nivas Prasanna",
+				"profile_path": "/jIxNEB1AzCFf2J8qOhltR1goNfV.jpg",
+				"job": "Playback Singer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 2976576,
+				"name": "MK Balaji",
+				"job": "Lyricist",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 2506558,
+				"name": "Yogi B",
+				"job": "Playback Singer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 3223352,
+				"name": "Aditi Shankar",
+				"profile_path": "/oZQFKfTMnqZDW7z5v9qL1pkN6Bh.jpg",
+				"job": "Playback Singer",
+				"department": "Sound",
+				"gender": 1
+			},
+			{
+				"id": 2448844,
+				"name": "Pappanadu C. Udhayakumar",
+				"job": "Production Design",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 3528746,
+				"name": "T. Mathavan",
+				"job": "VFX Supervisor",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 2420696,
+				"name": "Chandru Ranganathan",
+				"job": "Publicist",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 6698938,
+				"name": "Sivakumar M",
+				"job": "Sound",
+				"department": "Sound"
+			},
+			{
+				"id": 6698943,
+				"name": "Prithwish Ganguly",
+				"job": "Director of Communications",
+				"department": "Crew"
+			},
+			{
+				"id": 6698944,
+				"name": "Dinakar Velmurugan",
+				"job": "Supervising Producer",
+				"department": "Production"
+			},
+			{
+				"id": 3859879,
+				"name": "V. Senthuran",
+				"job": "Supervising Producer",
+				"department": "Production"
+			},
+			{
+				"id": 3535241,
+				"name": "PRO Gunaseelan",
+				"job": "Public Relations",
+				"department": "Crew",
+				"gender": 2
+			}
+		]
+	}
+}
