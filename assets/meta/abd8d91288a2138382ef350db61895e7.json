@@ -1,0 +1,237 @@
+{
+	"id": 1395627,
+	"title": "Vrushakarma",
+	"fcg_title": "Vrushakarma",
+	"original_title": "వృషకర్మ",
+	"original_language": "te",
+	"genres": [
+		{
+			"id": 9648,
+			"name": "Mystery"
+		},
+		{
+			"id": 53,
+			"name": "Thriller"
+		},
+		{
+			"id": 12,
+			"name": "Adventure"
+		}
+	],
+	"overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+	"backdrop_path": "/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg",
+	"poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+	"release_date": "2026-12-03",
+	"credits": {
+		"cast": [
+			{
+				"id": 237052,
+				"order": 0,
+				"name": "Naga Chaitanya Akkineni",
+				"profile_path": "/tV82v41Mj5rkIKWR5ryNFonAQKw.jpg",
+				"gender": 2
+			},
+			{
+				"id": 2504878,
+				"order": 1,
+				"name": "Meenakshi Chaudhary",
+				"profile_path": "/hfqnuuaLyz4BM7zc5UXKMhf4lJV.jpg",
+				"character": "Daksha",
+				"gender": 1
+			},
+			{
+				"id": 2505976,
+				"order": 2,
+				"name": "Sparsh Shrivastava",
+				"profile_path": "/d123XZfocCLnc5LAjrlBifffYFf.jpg",
+				"gender": 2
+			},
+			{
+				"id": 141704,
+				"order": 3,
+				"name": "Jayaram",
+				"profile_path": "/cc1SfVFctuYH353NgxXNBoAFX2d.jpg",
+				"character": "Professor Ranganath",
+				"gender": 2
+			},
+			{
+				"id": 1638503,
+				"order": 4,
+				"name": "Satya",
+				"profile_path": "/fWHqfjiqnORU6R2fqwiJnowujdP.jpg",
+				"gender": 2
+			},
+			{
+				"id": 3853591,
+				"order": 5,
+				"name": "Baby Kiara Khanna",
+				"profile_path": "/uFMxAQ0B6vbkk4EE7BzDiKr7szp.jpg",
+				"gender": 1
+			}
+		],
+		"crew": [
+			{
+				"id": 1665566,
+				"name": "Karthik Varma Dandu",
+				"job": "Director",
+				"department": "Directing",
+				"gender": 2
+			},
+			{
+				"id": 1211504,
+				"name": "BVSN Prasad",
+				"profile_path": "/vS385izkenW8jKvVFZvQQPIFR5o.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 2519053,
+				"name": "Sri Nagendra Prasad Tangala",
+				"profile_path": "/17M5kfnBlTyrGc4kAaJHt01Yn9N.jpg",
+				"job": "Production Design",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 1526585,
+				"name": "Naveen Nooli",
+				"profile_path": "/dTYIRplqzKtT6LB8uONcIcsJz6I.jpg",
+				"job": "Editor",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 2035068,
+				"name": "Archana Rao",
+				"job": "Costume Designer",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 237051,
+				"name": "Sukumar",
+				"profile_path": "/7TztELIhekyJrR9jxLyuqBYZ5TF.jpg",
+				"job": "Screenplay",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 2200190,
+				"name": "Vamsi Shekar",
+				"job": "Public Relations",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1765046,
+				"name": "Vamsi Kaka",
+				"profile_path": "/7Q71Q3MvVHRn7z9uwkjyFWsgR9w.jpg",
+				"job": "Public Relations",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1948234,
+				"name": "Ragul Dharuman",
+				"job": "Director of Photography",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 1752063,
+				"name": "B. Ajaneesh Loknath",
+				"profile_path": "/6XkG5XC2YuCREylRpqa9L3W0hjj.jpg",
+				"job": "Original Music Composer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 2162152,
+				"name": "R. R. Gogu",
+				"job": "Co-Director",
+				"department": "Directing"
+			},
+			{
+				"id": 5198747,
+				"name": "Aesthetic Kunjamma",
+				"profile_path": "/b72AAeSG8mV6J8SgYvfghPBoegN.jpg",
+				"job": "Publicist",
+				"department": "Production"
+			},
+			{
+				"id": 3302060,
+				"name": "Vivek Anand",
+				"profile_path": "/hWnKDWqENHGXENnWis9MG8cThKf.jpg",
+				"job": "Colorist",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 1701653,
+				"name": "Todor Lazarov",
+				"job": "Stunt Coordinator",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 3806909,
+				"name": "Karunakar",
+				"job": "Stunt Coordinator",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 3463738,
+				"name": "Madhu Maduri",
+				"job": "Public Relations",
+				"department": "Crew"
+			},
+			{
+				"id": 1643578,
+				"name": "Sachin Sudhakaran",
+				"profile_path": "/uCr5Q0tx3MkVFFQC1XlNCUrRAeq.jpg",
+				"job": "Sound Designer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1643577,
+				"name": "Hari Haran",
+				"profile_path": "/p8eA1lehNhAsXeYI9o35IOXY7B4.jpg",
+				"job": "Sound Designer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 3945825,
+				"name": "Krushna Hari",
+				"job": "Dialogue",
+				"department": "Writing"
+			},
+			{
+				"id": 1109234,
+				"name": "Rajashekharan Rajeev",
+				"job": "VFX Supervisor",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 3945820,
+				"name": "Narasimha Chary Chennoju",
+				"job": "Executive Producer",
+				"department": "Production"
+			},
+			{
+				"id": 2205758,
+				"name": "Ishan Saksena",
+				"job": "Co-Producer",
+				"department": "Production"
+			},
+			{
+				"id": 3945819,
+				"name": "Ashok Bandreddy",
+				"job": "Co-Producer",
+				"department": "Production"
+			}
+		]
+	}
+}
