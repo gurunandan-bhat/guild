@@ -17,8 +17,3 @@ weight  = 20
 name    = 'Critics'
 pageRef = '/critics'
 weight  = 30
-
-[[main]]
-name    = 'Newsletter'
-pageRef = 'https://www.filmcriticsguild.com/newsletter/subscribe'
-weight  = 40
