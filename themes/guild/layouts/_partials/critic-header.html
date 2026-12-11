@@ -28,7 +28,7 @@
 				</p>
 				<p class="media-card__title">
 					{{- if $short }}
-						{{ $review.Params.Date.Format "Mon, January 2 2006" }}
+						{{ $review.Date.Format "Mon, January 2 2006" }}
 					{{- else }}
 						{{ $review.Params.subtitle }}
 					{{- end }}
