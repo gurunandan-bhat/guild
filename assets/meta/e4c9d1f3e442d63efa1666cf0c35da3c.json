@@ -1,0 +1,605 @@
+{
+	"id": 1170608,
+	"title": "Dune: Part Three",
+	"fcg_title": "Dune: Part Three",
+	"original_title": "Dune: Part Three",
+	"original_language": "en",
+	"genres": [
+		{
+			"id": 878,
+			"name": "Science Fiction"
+		},
+		{
+			"id": 12,
+			"name": "Adventure"
+		}
+	],
+	"overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+	"backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+	"poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+	"release_date": "2026-12-15",
+	"credits": {
+		"cast": [
+			{
+				"id": 1190668,
+				"order": 0,
+				"name": "Timothée Chalamet",
+				"profile_path": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg",
+				"character": "Paul Atreides",
+				"gender": 2
+			},
+			{
+				"id": 505710,
+				"order": 1,
+				"name": "Zendaya",
+				"profile_path": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg",
+				"character": "Chani",
+				"gender": 1
+			},
+			{
+				"id": 117642,
+				"order": 2,
+				"name": "Jason Momoa",
+				"profile_path": "/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg",
+				"character": "Hayt",
+				"gender": 2
+			},
+			{
+				"id": 1373737,
+				"order": 3,
+				"name": "Florence Pugh",
+				"profile_path": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg",
+				"character": "Princess Irulan",
+				"gender": 1
+			},
+			{
+				"id": 933238,
+				"order": 4,
+				"name": "Rebecca Ferguson",
+				"profile_path": "/lJloTOheuQSirSLXNA3JHsrMNfH.jpg",
+				"character": "Lady Jessica",
+				"gender": 1
+			},
+			{
+				"id": 4812,
+				"order": 5,
+				"name": "Isaach de Bankolé",
+				"profile_path": "/aGjABQBgTA3tduuh54hzWx0aQ44.jpg",
+				"character": "Farok",
+				"gender": 2
+			},
+			{
+				"id": 44079,
+				"order": 6,
+				"name": "Charlotte Rampling",
+				"profile_path": "/7fhg5FCcl0VfYERP5D0unpybqgx.jpg",
+				"character": "Reverend Mother Mohiam",
+				"gender": 1
+			},
+			{
+				"id": 1397778,
+				"order": 7,
+				"name": "Anya Taylor-Joy",
+				"profile_path": "/qYNofOjlRke2MlJVihmJmEdQI4v.jpg",
+				"character": "Alia Atreides",
+				"gender": 1
+			},
+			{
+				"id": 11288,
+				"order": 8,
+				"name": "Robert Pattinson",
+				"profile_path": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg",
+				"character": "Scytale",
+				"gender": 2
+			},
+			{
+				"id": 3810,
+				"order": 9,
+				"name": "Javier Bardem",
+				"profile_path": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg",
+				"character": "Stilgar",
+				"gender": 2
+			},
+			{
+				"id": 1722814,
+				"order": 10,
+				"name": "Nakoa-Wolf Momoa",
+				"profile_path": "/y5dhw5L3M0ZVgaJm7qA67cQGOsJ.jpg",
+				"character": "Leto II",
+				"gender": 2
+			},
+			{
+				"id": 4070075,
+				"order": 11,
+				"name": "Ida Brooke",
+				"profile_path": "/e9kGzuYnYRMvRcPo0tBmIV2Phhy.jpg",
+				"character": "Ghanima",
+				"gender": 1
+			},
+			{
+				"id": 16851,
+				"order": 12,
+				"name": "Josh Brolin",
+				"profile_path": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg",
+				"character": "Gurney Halleck",
+				"gender": 2
+			},
+			{
+				"id": 1406066,
+				"order": 13,
+				"name": "Dave Whitehead",
+				"character": "Edric",
+				"gender": 2
+			},
+			{
+				"id": 81838,
+				"order": 14,
+				"name": "Hassam Ghancy",
+				"profile_path": "/6kjD4BGf0DvgQSwRVjzFLaFXfIk.jpg",
+				"character": "Otheym",
+				"gender": 2
+			},
+			{
+				"id": 4554432,
+				"order": 15,
+				"name": "Oxa Hazel",
+				"character": "Masked Priestess",
+				"gender": 1
+			}
+		],
+		"crew": [
+			{
+				"id": 137427,
+				"name": "Denis Villeneuve",
+				"profile_path": "/433lXlkdMGXzrpwnKM4Ul1sln15.jpg",
+				"job": "Screenplay",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 137427,
+				"name": "Denis Villeneuve",
+				"profile_path": "/433lXlkdMGXzrpwnKM4Ul1sln15.jpg",
+				"job": "Director",
+				"department": "Directing",
+				"gender": 2
+			},
+			{
+				"id": 12506,
+				"name": "Frank Herbert",
+				"profile_path": "/1uE09gzcwXMjCfXZfXXwNDIHaXG.jpg",
+				"job": "Novel",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 15000,
+				"name": "Richard P. Rubinstein",
+				"profile_path": "/1W6lkgvwYUHj0DiJJZ5i98bMPG8.jpg",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1905971,
+				"name": "Tanya Lapointe",
+				"profile_path": "/fSIQqm9PqqyPexLDRU5WCwS76L6.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 114408,
+				"name": "Mary Parent",
+				"profile_path": "/jTh9ngfGF8DQvKwGM8rXSmfbQTj.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 54211,
+				"name": "Thomas Tull",
+				"profile_path": "/gRvTHmNKEqzyt2sGvpjrAvmloy0.jpg",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 137427,
+				"name": "Denis Villeneuve",
+				"profile_path": "/433lXlkdMGXzrpwnKM4Ul1sln15.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 13367,
+				"name": "John Harrison",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 969171,
+				"name": "Linus Sandgren",
+				"profile_path": "/ihiOYVxA7XwgSJva5C7HZuGopY5.jpg",
+				"job": "Director of Photography",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 947,
+				"name": "Hans Zimmer",
+				"profile_path": "/tpQnDeHY15szIXvpnhlprufz4d.jpg",
+				"job": "Original Music Composer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 102873,
+				"name": "Patrice Vermette",
+				"profile_path": "/9d7tUZQIb1QjiXrUaN9hhKm07XW.jpg",
+				"job": "Production Design",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 958488,
+				"name": "Jacqueline West",
+				"profile_path": "/yN1c0lFV69UYMLUKWRXCPYl3dhV.jpg",
+				"job": "Costume Design",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 999565,
+				"name": "Joe Walker",
+				"profile_path": "/2pfPFxb2I0ulvMZx5B7juwvuU3I.jpg",
+				"job": "Editor",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 17315,
+				"name": "Cale Boyter",
+				"profile_path": "/jeRsKRHuSJcTdciWmkO6LrBULw2.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 6410,
+				"name": "Francine Maisler",
+				"profile_path": "/j97ggx3P5YRTbXEtPorQq9ge9JH.jpg",
+				"job": "Casting",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1790474,
+				"name": "Brian Herbert",
+				"profile_path": "/aUkuwDrFeOZU5BAXk1JeMGC6iL3.jpg",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1790475,
+				"name": "Byron Merritt",
+				"job": "Executive Producer",
+				"department": "Production"
+			},
+			{
+				"id": 1790476,
+				"name": "Kim Herbert",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1405198,
+				"name": "David Sinfield",
+				"job": "Chief Lighting Technician",
+				"department": "Lighting",
+				"gender": 2
+			},
+			{
+				"id": 1578404,
+				"name": "Tamara Marini",
+				"job": "Supervising Art Director",
+				"department": "Art",
+				"gender": 1
+			},
+			{
+				"id": 53114,
+				"name": "Shane Vieau",
+				"job": "Set Decoration",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 36402,
+				"name": "Heike Merker",
+				"profile_path": "/8IEwV5D80UDoXBPxR3TlyYVzkHr.jpg",
+				"job": "Hair Designer",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 36402,
+				"name": "Heike Merker",
+				"profile_path": "/8IEwV5D80UDoXBPxR3TlyYVzkHr.jpg",
+				"job": "Makeup Designer",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 997661,
+				"name": "Eva von Bahr",
+				"job": "Prosthetic Designer",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 1416947,
+				"name": "Gareth John",
+				"profile_path": "/a78TkVdHylUzePKTmwHF3OoIkpc.jpg",
+				"job": "Production Sound Mixer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1341403,
+				"name": "Richard King",
+				"profile_path": "/6gR9Q5Tj0LbGP3YQJegdKJvds4u.jpg",
+				"job": "Supervising Sound Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1341403,
+				"name": "Richard King",
+				"profile_path": "/6gR9Q5Tj0LbGP3YQJegdKJvds4u.jpg",
+				"job": "Sound Designer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 16177,
+				"name": "Ron Bartlett",
+				"profile_path": "/AmFG81joHLkvnh4Io20TdCCBk8P.jpg",
+				"job": "Sound Re-Recording Mixer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1530231,
+				"name": "Gerd Nefzer",
+				"profile_path": "/kjB2Y6ank36LvpkTRHXddVGv3wy.jpg",
+				"job": "Special Effects Supervisor",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 2086976,
+				"name": "Lee Morrison",
+				"profile_path": "/A0j29PPW9Jw31VXRilgy5qYbXD2.jpg",
+				"job": "Stunt Coordinator",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1391732,
+				"name": "Jason Ewart",
+				"job": "\"A\" Camera Operator",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 1391732,
+				"name": "Jason Ewart",
+				"job": "Steadicam Operator",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 1400540,
+				"name": "Sheila Waldron",
+				"job": "Script Supervisor",
+				"department": "Directing",
+				"gender": 1
+			},
+			{
+				"id": 6049081,
+				"name": "Keserü Barbara",
+				"job": "Makeup Artist",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 2764801,
+				"name": "Joeke Bonthuys",
+				"job": "Makeup \u0026 Hair",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 6060696,
+				"name": "Barbara Gosztony",
+				"job": "Hairstylist",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 209343,
+				"name": "Brian K. Vaughan",
+				"profile_path": "/9w2ATQ4YW4Kpp9zA90jMEWzstow.jpg",
+				"job": "Screenplay",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 1982162,
+				"name": "Paul Lambert",
+				"profile_path": "/6hynQERnQfZOeTOmnopEGonhFR5.jpg",
+				"job": "Visual Effects Supervisor",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 1630906,
+				"name": "Paul V. Molles",
+				"job": "Visual Effects Producer",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 1725775,
+				"name": "Michael Grobe",
+				"job": "Visual Effects Supervisor",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 3148018,
+				"name": "Stephen James",
+				"profile_path": "/6FRludXDBJItXZc5xKwrHfbwXnr.jpg",
+				"job": "Visual Effects Supervisor",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 1545987,
+				"name": "Rhys Salcombe",
+				"job": "Visual Effects Supervisor",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 1621764,
+				"name": "Arnaud Brisebois",
+				"profile_path": "/1FPauId3kJbG95A6ZHUE2pJPzF6.jpg",
+				"job": "Visual Effects Supervisor",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 1455302,
+				"name": "Love Larson",
+				"profile_path": "/hdiqU9Mid0w1uCBjrgkdYGiRrbD.jpg",
+				"job": "Prosthetic Designer",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 2
+			},
+			{
+				"id": 1465952,
+				"name": "David Campbell-Bell",
+				"job": "Unit Production Manager",
+				"department": "Production"
+			},
+			{
+				"id": 2364439,
+				"name": "Joshua Grode",
+				"profile_path": "/ml68ZszfnKN5VGPQXkxqdVmrRW9.jpg",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 62739,
+				"name": "Herb Gains",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1790477,
+				"name": "Kevin J. Anderson",
+				"profile_path": "/aSeKPlvsPwkO1sc9IbDyL82016u.jpg",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1426313,
+				"name": "Jessica Derhammer",
+				"job": "Executive Producer",
+				"department": "Production"
+			},
+			{
+				"id": 10570,
+				"name": "Joseph M. Caracciolo Jr.",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 6090061,
+				"name": "Mag Sarnowska",
+				"job": "Visual Effects Supervisor",
+				"department": "Visual Effects",
+				"gender": 1
+			},
+			{
+				"id": 1415487,
+				"name": "Eric Barba",
+				"profile_path": "/bLtMpoaZURDF43lFVonIlJAcDnn.jpg",
+				"job": "Visual Effects Supervisor",
+				"department": "Visual Effects",
+				"gender": 2
+			},
+			{
+				"id": 2974,
+				"name": "Roger Yuan",
+				"profile_path": "/jHdxbT6n3ToYKw0DVFIUkva86SO.jpg",
+				"job": "Other",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1377220,
+				"name": "Doug Hemphill",
+				"profile_path": "/jpShbzJgiLoM4iZZcDe3KmoqnG4.jpg",
+				"job": "Sound Re-Recording Mixer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1364427,
+				"name": "Clint Bennett",
+				"job": "Supervising Music Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1417841,
+				"name": "Ryan Rubin",
+				"job": "Supervising Music Editor",
+				"department": "Sound"
+			},
+			{
+				"id": 3762909,
+				"name": "Seth Kaplan",
+				"job": "Music Editor",
+				"department": "Sound"
+			},
+			{
+				"id": 10570,
+				"name": "Joseph M. Caracciolo Jr.",
+				"job": "Unit Production Manager",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1426313,
+				"name": "Jessica Derhammer",
+				"job": "Unit Production Manager",
+				"department": "Production"
+			},
+			{
+				"id": 1813983,
+				"name": "Jack Ravenscroft",
+				"job": "First Assistant Director",
+				"department": "Directing",
+				"gender": 2
+			}
+		]
+	}
+}

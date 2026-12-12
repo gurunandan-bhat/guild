@@ -1,0 +1,701 @@
+{
+	"id": 1585239,
+	"title": "Club Kid",
+	"fcg_title": "Club Kid",
+	"original_title": "Club Kid",
+	"original_language": "en",
+	"genres": [
+		{
+			"id": 35,
+			"name": "Comedy"
+		},
+		{
+			"id": 18,
+			"name": "Drama"
+		}
+	],
+	"overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+	"backdrop_path": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+	"poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+	"release_date": "2026-11-04",
+	"credits": {
+		"cast": [
+			{
+				"id": 1760947,
+				"order": 0,
+				"name": "Jordan Firstman",
+				"profile_path": "/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg",
+				"character": "Peter Green",
+				"gender": 2
+			},
+			{
+				"id": 5171095,
+				"order": 1,
+				"name": "Reggie Absolom",
+				"profile_path": "/xm5tTBhdtljTh4hugT4ap0HX3Rd.jpg",
+				"character": "Arlo Baker",
+				"gender": 2
+			},
+			{
+				"id": 1289968,
+				"order": 2,
+				"name": "Cara Delevingne",
+				"profile_path": "/c4tJZGeygZf0tX2VCyOqzxICijb.jpg",
+				"character": "Sophie",
+				"gender": 1
+			},
+			{
+				"id": 1413390,
+				"order": 3,
+				"name": "Diego Calva",
+				"profile_path": "/6JrirYMMyt7xuWICSvROipsMjOm.jpg",
+				"character": "Oscar",
+				"gender": 2
+			},
+			{
+				"id": 1532312,
+				"order": 4,
+				"name": "Kirby Howell-Baptiste",
+				"profile_path": "/hXJmhnsi6JwtlTLASj8mUMFzYdW.jpg",
+				"character": "Edison",
+				"gender": 1
+			},
+			{
+				"id": 13023,
+				"order": 5,
+				"name": "Colleen Camp",
+				"profile_path": "/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg",
+				"character": "Evelyn",
+				"gender": 1
+			},
+			{
+				"id": 1248292,
+				"order": 6,
+				"name": "Vicki Pepperdine",
+				"profile_path": "/yjB62bE4jH1KtAKDMjlicd27Em2.jpg",
+				"character": "Lydia Chestworth",
+				"gender": 1
+			},
+			{
+				"id": 2061080,
+				"order": 7,
+				"name": "Nigil Whyte",
+				"profile_path": "/hzoKJzP3gIEhuFIbtDqRYKze0jW.jpg",
+				"character": "Devon"
+			},
+			{
+				"id": 5857295,
+				"order": 8,
+				"name": "Eldar Isgandarov",
+				"profile_path": "/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg",
+				"character": "Nicky",
+				"gender": 2
+			},
+			{
+				"id": 4786524,
+				"order": 9,
+				"name": "Saturn Risin9",
+				"profile_path": "/dN8FoFvDRwLBMYOog2n4jdtperV.jpg",
+				"character": "Saffron",
+				"gender": 1
+			},
+			{
+				"id": 1670961,
+				"order": 10,
+				"name": "Miss Benny",
+				"profile_path": "/jLOnurv8aatAFGNrVHORFubfrud.jpg",
+				"character": "Almi",
+				"gender": 1
+			},
+			{
+				"id": 6459226,
+				"order": 11,
+				"name": "Alaska Riley",
+				"character": "Hanna"
+			},
+			{
+				"id": 1891712,
+				"order": 12,
+				"name": "Jamil Zraikat",
+				"character": "Taxi Driver",
+				"gender": 2
+			},
+			{
+				"id": 6558718,
+				"order": 13,
+				"name": "Travis Jackson",
+				"character": "Carter"
+			},
+			{
+				"id": 5616123,
+				"order": 14,
+				"name": "Ben Hannon Hubley",
+				"character": "Gay 2",
+				"gender": 2
+			},
+			{
+				"id": 6558719,
+				"order": 15,
+				"name": "Michael Cuby",
+				"character": "Gay 3"
+			},
+			{
+				"id": 6218591,
+				"order": 16,
+				"name": "Tanner Devore",
+				"profile_path": "/iGyujWXNrzoSjUye916I48GSK2y.jpg",
+				"character": "Whiny Gay",
+				"gender": 2
+			},
+			{
+				"id": 6558723,
+				"order": 17,
+				"name": "Linux Wilkinson",
+				"character": "Fabulous Girl"
+			},
+			{
+				"id": 2240311,
+				"order": 18,
+				"name": "Sam Wilkes",
+				"character": "Percy"
+			},
+			{
+				"id": 6558725,
+				"order": 19,
+				"name": "Paris Petitjean",
+				"character": "Leonora"
+			},
+			{
+				"id": 4823503,
+				"order": 20,
+				"name": "Jack Cameron Kay",
+				"profile_path": "/lKucMYDTqj2e7PsmAXzaY5H6Hsm.jpg",
+				"character": "Dan",
+				"gender": 2
+			},
+			{
+				"id": 6558728,
+				"order": 21,
+				"name": "David Peck",
+				"character": "Bert"
+			},
+			{
+				"id": 6558736,
+				"order": 22,
+				"name": "Jonah Collins",
+				"character": "Wolfgang"
+			},
+			{
+				"id": 6558737,
+				"order": 23,
+				"name": "Nick Barclay",
+				"character": "Davey"
+			},
+			{
+				"id": 3963321,
+				"order": 24,
+				"name": "Alaina Surgener",
+				"profile_path": "/aNBcrN9GlK51ZajUbnaIKJcbW4L.jpg",
+				"character": "Janine",
+				"gender": 1
+			},
+			{
+				"id": 6558742,
+				"order": 25,
+				"name": "Bill Army",
+				"character": "Danny"
+			},
+			{
+				"id": 1461460,
+				"order": 26,
+				"name": "André Dae Kim",
+				"profile_path": "/khUMPN88OaEgBoOQQoMjxfFE6f8.jpg",
+				"character": "Ko",
+				"gender": 2
+			},
+			{
+				"id": 3501692,
+				"order": 27,
+				"name": "Brian D. Cohen",
+				"profile_path": "/y4bxKR30HkFog8Ud9nbcJmzWgsH.jpg",
+				"character": "Angry Man"
+			},
+			{
+				"id": 2657735,
+				"order": 28,
+				"name": "Edy Modica",
+				"profile_path": "/a24xyuf45xn884jkiRGDk3fB9Gc.jpg",
+				"character": "Kyra",
+				"gender": 1
+			},
+			{
+				"id": 1778610,
+				"order": 29,
+				"name": "Ruby McCollister",
+				"profile_path": "/qNtXDlVXKqRpDBVBWhCKw6xFv68.jpg",
+				"character": "Celeste",
+				"gender": 1
+			},
+			{
+				"id": 6558748,
+				"order": 30,
+				"name": "River Moon",
+				"character": "Maurice"
+			},
+			{
+				"id": 4739681,
+				"order": 31,
+				"name": "Shygirl",
+				"profile_path": "/jsd9KZ4qnmYG02UHZ9y1sXREGhG.jpg",
+				"character": "Shygirl",
+				"gender": 1
+			},
+			{
+				"id": 4972415,
+				"order": 32,
+				"name": "Shawn Dickerson",
+				"character": "Door Guy"
+			},
+			{
+				"id": 1586170,
+				"order": 33,
+				"name": "Ann Carr",
+				"profile_path": "/bBWEU8NQlociNGbGDZo41qFJxN1.jpg",
+				"character": "Woman",
+				"gender": 1
+			},
+			{
+				"id": 931344,
+				"order": 34,
+				"name": "Annie Henk",
+				"profile_path": "/pgksrdfvFYTFXX7une0X2ryYmMU.jpg",
+				"character": "Sherene"
+			},
+			{
+				"id": 6558750,
+				"order": 35,
+				"name": "Thomas Moriarty",
+				"character": "11 y/o Boy"
+			},
+			{
+				"id": 6558751,
+				"order": 36,
+				"name": "Michael Khalid Karadsheh",
+				"character": "Samuel"
+			},
+			{
+				"id": 6558752,
+				"order": 37,
+				"name": "Dan Hyman",
+				"character": "Muscle Queen"
+			},
+			{
+				"id": 1937770,
+				"order": 38,
+				"name": "Angela Fornero",
+				"profile_path": "/yuFfuYTsO55qXLJj5tEUX4nJ9dv.jpg",
+				"character": "Vanessa",
+				"gender": 1
+			},
+			{
+				"id": 2339126,
+				"order": 39,
+				"name": "Dan Kellmer",
+				"profile_path": "/xsyhy8VSmewkt9v2OdIN74kWpCP.jpg",
+				"character": "Officer Phelps",
+				"gender": 2
+			},
+			{
+				"id": 1616784,
+				"order": 40,
+				"name": "Ellie White",
+				"profile_path": "/kIc4g1MsL4RZsNtaBFgkQMN96Ul.jpg",
+				"character": "Florence Darcey",
+				"gender": 1
+			},
+			{
+				"id": 1896855,
+				"order": 41,
+				"name": "Frank Bourke",
+				"profile_path": "/1AWUOKX5978SbppSTLZjtyGnl70.jpg",
+				"character": "Court Clerk",
+				"gender": 2
+			},
+			{
+				"id": 1013049,
+				"order": 42,
+				"name": "Franc Ashman",
+				"profile_path": "/5rlJDn4G7YaeaBW8zaTJS2hXRfM.jpg",
+				"character": "Samantha Seaburn",
+				"gender": 1
+			},
+			{
+				"id": 2804099,
+				"order": 43,
+				"name": "Nick Pinkerton",
+				"profile_path": "/EnNXK6BBSfTm9yDwxVsOlkedvL.jpg",
+				"character": "Professor (voice)"
+			},
+			{
+				"id": 2403026,
+				"order": 44,
+				"name": "Jack Irv",
+				"profile_path": "/uNHShAEV3mfozCFFo5Bo0qz5MDb.jpg",
+				"character": "Bartender",
+				"gender": 2
+			},
+			{
+				"id": 4783739,
+				"order": 45,
+				"name": "Ludwig Hurtado",
+				"profile_path": "/urepJTII1dBcRbMWnZcrK8lJiZU.jpg",
+				"character": "Gay Guy (uncredited)"
+			},
+			{
+				"id": 1229587,
+				"order": 46,
+				"name": "Amanda Lepore",
+				"profile_path": "/1PlZVL3QAmawAvacnSxr3hQTmnJ.jpg",
+				"character": "Amanda Lepore (uncredited)",
+				"gender": 1
+			},
+			{
+				"id": 2954225,
+				"order": 47,
+				"name": "Kandy Muse",
+				"profile_path": "/2tJqlZx9MgthGqdaJHBeESWNW41.jpg",
+				"character": "Drag Queen (uncredited)",
+				"gender": 2
+			},
+			{
+				"id": 5592145,
+				"order": 48,
+				"name": "Isobel Fox",
+				"profile_path": "/rYhb3VMooNLWxpPyH1MquWBHDc.jpg",
+				"character": "Club Goer (uncredited)",
+				"gender": 1
+			},
+			{
+				"id": 6721012,
+				"order": 49,
+				"name": "Louis Bubko",
+				"character": "Coke Gay (uncredited)"
+			},
+			{
+				"id": 6721014,
+				"order": 50,
+				"name": "Mustafaa Simpson",
+				"character": "Coke Gay (uncredited)"
+			},
+			{
+				"id": 6721017,
+				"order": 51,
+				"name": "Izzy Alcantar",
+				"character": "Coke Gay (uncredited)"
+			},
+			{
+				"id": 6721026,
+				"order": 52,
+				"name": "Tyjah",
+				"character": "Coke Gay (uncredited)"
+			}
+		],
+		"crew": [
+			{
+				"id": 1760947,
+				"name": "Jordan Firstman",
+				"profile_path": "/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg",
+				"job": "Director",
+				"department": "Directing",
+				"gender": 2
+			},
+			{
+				"id": 2325919,
+				"name": "Alex Coco",
+				"profile_path": "/3NVOi312qdQLeMI7T2KsriQf36V.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 3890433,
+				"name": "Galen Core",
+				"profile_path": "/pGQE9N1Oma6jYBQ1ppmcvDF1HwA.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 2403019,
+				"name": "Olmo Schnabel",
+				"profile_path": "/bstnalDUmTlxBvivgvd6KlPXwmO.jpg",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 1760947,
+				"name": "Jordan Firstman",
+				"profile_path": "/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 141298,
+				"name": "Daniela Taplin Lundberg",
+				"profile_path": "/5IukhAoQf3puYJvdsIYTsSAdwCy.jpg",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1388962,
+				"name": "Adam Newport-Berra",
+				"profile_path": "/cex0jRPbj2XYr30W9h9fLfPtRfC.jpg",
+				"job": "Director of Photography",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 51922,
+				"name": "Carmen Cuba",
+				"profile_path": "/994fHTwOhrpvO8mnroGaGHZ2s11.jpg",
+				"job": "Casting",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 1554206,
+				"name": "Cristóbal Tapia de Veer",
+				"profile_path": "/p7Wj8KkSKTM5JGR22tethLlVMXJ.jpg",
+				"job": "Original Music Composer",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1636701,
+				"name": "Stephen Phelps",
+				"profile_path": "/wTahOcrrRFb6HRlZoXojHKJzxZG.jpg",
+				"job": "Production Design",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 3650045,
+				"name": "Emily Costantino",
+				"job": "Costume Design",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 4820488,
+				"name": "Selena Montania",
+				"job": "Casting Associate",
+				"department": "Production",
+				"gender": 1
+			},
+			{
+				"id": 2028578,
+				"name": "Kat Hess",
+				"job": "Second Assistant Director",
+				"department": "Directing",
+				"gender": 1
+			},
+			{
+				"id": 4029990,
+				"name": "Andrew Harrington",
+				"job": "Second Second Assistant Director",
+				"department": "Directing"
+			},
+			{
+				"id": 5616123,
+				"name": "Ben Hannon Hubley",
+				"job": "Co-Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 2456710,
+				"name": "Ryan Heller",
+				"profile_path": "/piGFcSxNsVZQzanG7c6nnnbfCjn.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 2500212,
+				"name": "Ian M. Stratford",
+				"job": "Executive Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 6219054,
+				"name": "Charles Croft",
+				"job": "Executive Producer",
+				"department": "Production"
+			},
+			{
+				"id": 2021956,
+				"name": "Jasmine Daghighian",
+				"job": "Executive Producer",
+				"department": "Production"
+			},
+			{
+				"id": 2037379,
+				"name": "Michael Bloom",
+				"profile_path": "/bGGWYeIcr9mBBd03LCRH1Ikfv4H.jpg",
+				"job": "Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 3990826,
+				"name": "Josh Montes",
+				"job": "Co-Producer",
+				"department": "Production",
+				"gender": 2
+			},
+			{
+				"id": 3883718,
+				"name": "Peter McClellan",
+				"job": "Co-Producer",
+				"department": "Production"
+			},
+			{
+				"id": 6235677,
+				"name": "Matthew Wang",
+				"job": "Music Editor",
+				"department": "Sound"
+			},
+			{
+				"id": 1624284,
+				"name": "John Warrin",
+				"job": "Supervising Sound Editor",
+				"department": "Sound"
+			},
+			{
+				"id": 1624284,
+				"name": "John Warrin",
+				"job": "Sound Re-Recording Mixer",
+				"department": "Sound"
+			},
+			{
+				"id": 1624284,
+				"name": "John Warrin",
+				"job": "Sound Designer",
+				"department": "Sound"
+			},
+			{
+				"id": 2720654,
+				"name": "Matthew Wang",
+				"job": "Music Editor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1531426,
+				"name": "Ryan Scott Fitzgerald",
+				"job": "Art Direction",
+				"department": "Art"
+			},
+			{
+				"id": 3281645,
+				"name": "Mary Chipman",
+				"job": "Makeup Department Head",
+				"department": "Costume \u0026 Make-Up",
+				"gender": 1
+			},
+			{
+				"id": 1456723,
+				"name": "Dean Neistat",
+				"profile_path": "/kxpdh3MKXci1KQtMoEnyVCrW3Zd.jpg",
+				"job": "Stunt Coordinator",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 113844,
+				"name": "Howard Paar",
+				"job": "Music Supervisor",
+				"department": "Sound",
+				"gender": 2
+			},
+			{
+				"id": 1935188,
+				"name": "Taylor Levy",
+				"job": "Editor",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 1208221,
+				"name": "Sofía Subercaseaux",
+				"profile_path": "/9JKpF6CpoQ4MfIallD7jbvyyb8y.jpg",
+				"job": "Editor",
+				"department": "Editing",
+				"gender": 1
+			},
+			{
+				"id": 1760947,
+				"name": "Jordan Firstman",
+				"profile_path": "/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg",
+				"job": "Writer",
+				"department": "Writing",
+				"gender": 2
+			},
+			{
+				"id": 6506581,
+				"name": "Melissa Allen",
+				"job": "Additional Hairstylist",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 6506582,
+				"name": "Guadalupe Andres",
+				"job": "Tattoo Designer",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 6506583,
+				"name": "Jose E. Chavarria Jr.",
+				"job": "Key Hair Stylist",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 1366023,
+				"name": "Lauren Citera",
+				"job": "Hair Department Head",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 2370456,
+				"name": "Damien Vandercruyssen",
+				"job": "Colorist",
+				"department": "Editing",
+				"gender": 2
+			},
+			{
+				"id": 2581061,
+				"name": "Kit Sheridan",
+				"job": "Set Decoration",
+				"department": "Art",
+				"gender": 1
+			},
+			{
+				"id": 5131535,
+				"name": "Kyle Parsons",
+				"job": "Steadicam Operator",
+				"department": "Camera",
+				"gender": 2
+			},
+			{
+				"id": 1924221,
+				"name": "Andrew Hubbard",
+				"job": "Chief Lighting Technician",
+				"department": "Lighting"
+			}
+		]
+	}
+}
