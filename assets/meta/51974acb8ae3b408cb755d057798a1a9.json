@@ -1,0 +1,352 @@
+{
+	"id": 1666844,
+	"title": "Chaar Diwaari",
+	"fcg_title": "Chaar Diwaari",
+	"original_title": "Chaar Diwaari",
+	"original_language": "hi",
+	"genres": [
+		{
+			"id": 27,
+			"name": "Horror"
+		},
+		{
+			"id": 53,
+			"name": "Thriller"
+		},
+		{
+			"id": 18,
+			"name": "Drama"
+		}
+	],
+	"overview": "A tenant moves into a too good to be true Mumbai apartment only to realise that the house is shrinking in size.",
+	"backdrop_path": "/2b60b72ad1918572e9da67892f3a2116.webp",
+	"poster_path": "/s3yyXOCrd283ufUmjewg4N6roVk.jpg",
+	"release_date": "2026-02-28",
+	"credits": {
+		"cast": [
+			{
+				"id": 2405642,
+				"order": 0,
+				"name": "Abhinav Jha",
+				"profile_path": "/h2XamdiZJULj6l33kQAiVQNUdnn.jpg",
+				"character": "Tenant",
+				"gender": 2
+			},
+			{
+				"id": 6129953,
+				"order": 1,
+				"name": "Bhushan Patil",
+				"character": "Broker"
+			},
+			{
+				"id": 6129955,
+				"order": 2,
+				"name": "Priyanka Chaudhary",
+				"character": "Suhana"
+			},
+			{
+				"id": 6129956,
+				"order": 3,
+				"name": "Makarand Kendre",
+				"character": "Shukla"
+			},
+			{
+				"id": 2586733,
+				"order": 4,
+				"name": "Anushree Kushwaha",
+				"profile_path": "/tZ58GIfhobSLVmBmjuczKw4fjCs.jpg",
+				"character": "Maid",
+				"gender": 1
+			},
+			{
+				"id": 4085462,
+				"order": 5,
+				"name": "Aryan Singh Ahlawat",
+				"character": "Prospective Tenant"
+			},
+			{
+				"id": 6129958,
+				"order": 6,
+				"name": "Aayushi Hemnani",
+				"character": "Tenant #2"
+			}
+		],
+		"crew": [
+			{
+				"id": 6129959,
+				"name": "Syed Shadan",
+				"job": "Director",
+				"department": "Directing"
+			},
+			{
+				"id": 6129960,
+				"name": "Shivek Gupta",
+				"job": "Producer",
+				"department": "Production"
+			},
+			{
+				"id": 2405637,
+				"name": "Avni Goyal",
+				"job": "Production Designer",
+				"department": "Art"
+			},
+			{
+				"id": 6129966,
+				"name": "Rishabh Mukim",
+				"job": "Associate Producer",
+				"department": "Production"
+			},
+			{
+				"id": 6129968,
+				"name": "Naman Pincha",
+				"job": "Associate Producer",
+				"department": "Production"
+			},
+			{
+				"id": 6129970,
+				"name": "Aditya Joshi",
+				"job": "Associate Producer",
+				"department": "Production"
+			},
+			{
+				"id": 1322648,
+				"name": "Sanyukta Kaza",
+				"profile_path": "/4jZBYj70jIYX5fywbseJ6CwA7H9.jpg",
+				"job": "Editor",
+				"department": "Editing",
+				"gender": 1
+			},
+			{
+				"id": 1616623,
+				"name": "Shijin Melvin Hutton",
+				"job": "Sound Designer",
+				"department": "Sound"
+			},
+			{
+				"id": 4543384,
+				"name": "Abhishek Nair",
+				"job": "Sound Designer",
+				"department": "Sound"
+			},
+			{
+				"id": 4520378,
+				"name": "Keerthan Berny",
+				"job": "Sound Effects Designer",
+				"department": "Sound"
+			},
+			{
+				"id": 6129975,
+				"name": "Aditya Verma",
+				"job": "Associate Editor",
+				"department": "Editing"
+			},
+			{
+				"id": 3664784,
+				"name": "Mukund Narayan",
+				"job": "Associate Producer",
+				"department": "Production"
+			},
+			{
+				"id": 6129978,
+				"name": "Krish Ahuja",
+				"job": "Assistant Director",
+				"department": "Directing"
+			},
+			{
+				"id": 6129980,
+				"name": "Devansh Arya",
+				"job": "Script Supervisor",
+				"department": "Directing"
+			},
+			{
+				"id": 6129981,
+				"name": "Arjun Krishna",
+				"job": "Production Assistant",
+				"department": "Production"
+			},
+			{
+				"id": 6129984,
+				"name": "Nazim Khan",
+				"job": "Focus Puller",
+				"department": "Camera"
+			},
+			{
+				"id": 6129987,
+				"name": "Seneali Sayyed",
+				"job": "Gaffer",
+				"department": "Lighting"
+			},
+			{
+				"id": 6129999,
+				"name": "Nikhil Shanbhag",
+				"job": "Art Direction",
+				"department": "Art"
+			},
+			{
+				"id": 2041615,
+				"name": "Pallavi Pethkar",
+				"job": "Production Designer",
+				"department": "Art"
+			},
+			{
+				"id": 2362169,
+				"name": "Nilesh Vishwakarma",
+				"job": "Production Designer",
+				"department": "Art"
+			},
+			{
+				"id": 6130006,
+				"name": "Karishma Dhawan",
+				"job": "On-Set Dresser",
+				"department": "Art"
+			},
+			{
+				"id": 6130009,
+				"name": "Aditi Goyal",
+				"job": "Art Department Coordinator",
+				"department": "Art"
+			},
+			{
+				"id": 6130014,
+				"name": "Sonu Yadav",
+				"job": "Carpenter",
+				"department": "Art"
+			},
+			{
+				"id": 6130016,
+				"name": "Dileep Yadav",
+				"job": "Carpenter",
+				"department": "Art"
+			},
+			{
+				"id": 6130017,
+				"name": "Ganesh Devare",
+				"job": "Painter",
+				"department": "Art"
+			},
+			{
+				"id": 2972945,
+				"name": "Raju",
+				"job": "Painter",
+				"department": "Art",
+				"gender": 2
+			},
+			{
+				"id": 6130018,
+				"name": "Santosh",
+				"job": "Painter",
+				"department": "Art"
+			},
+			{
+				"id": 6130020,
+				"name": "Aayushi Hemnani",
+				"job": "Costume Coordinator",
+				"department": "Costume \u0026 Make-Up"
+			},
+			{
+				"id": 4533911,
+				"name": "Abhijeet Vishwanath Sapre",
+				"job": "Foley Supervisor",
+				"department": "Sound"
+			},
+			{
+				"id": 4533913,
+				"name": "Vicky Baburao Arolkar",
+				"job": "Foley Artist",
+				"department": "Sound"
+			},
+			{
+				"id": 5022542,
+				"name": "Nikhil Prakash Katkar",
+				"job": "Foley Recordist",
+				"department": "Sound"
+			},
+			{
+				"id": 5233466,
+				"name": "Amey Karhade",
+				"job": "Visual Effects Artist",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 6130024,
+				"name": "Jaswant Kumar",
+				"job": "Visual Effects Editor",
+				"department": "Visual Effects"
+			},
+			{
+				"id": 6037973,
+				"name": "Jay Dantara",
+				"job": "Post Production Supervisor",
+				"department": "Crew"
+			},
+			{
+				"id": 6130028,
+				"name": "Yash Soni",
+				"job": "Colorist",
+				"department": "Editing"
+			},
+			{
+				"id": 6130029,
+				"name": "Samiran Sonowal",
+				"job": "Color Assistant",
+				"department": "Editing"
+			},
+			{
+				"id": 6130030,
+				"name": "Manleen Sahoo",
+				"job": "Color Assistant",
+				"department": "Editing"
+			},
+			{
+				"id": 6130031,
+				"name": "Syed Zeeshan",
+				"job": "Legal Services",
+				"department": "Crew"
+			},
+			{
+				"id": 6130032,
+				"name": "Only Taste of India",
+				"job": "Catering",
+				"department": "Crew"
+			},
+			{
+				"id": 6129959,
+				"name": "Syed Shadan",
+				"job": "Writer",
+				"department": "Writing"
+			},
+			{
+				"id": 6129959,
+				"name": "Syed Shadan",
+				"job": "Producer",
+				"department": "Production"
+			},
+			{
+				"id": 5622977,
+				"name": "Rajiv Malu",
+				"job": "Director of Photography",
+				"department": "Camera"
+			},
+			{
+				"id": 6130022,
+				"name": "Yash Saxena",
+				"job": "Original Music Composer",
+				"department": "Sound"
+			},
+			{
+				"id": 85670,
+				"name": "Anurag Kashyap",
+				"profile_path": "/wS1aF7dFDnKC44ZbFkbDcIpmFq5.jpg",
+				"job": "Presenter",
+				"department": "Crew",
+				"gender": 2
+			},
+			{
+				"id": 1940152,
+				"name": "Ranjan Chandel",
+				"job": "Presenter",
+				"department": "Crew"
+			}
+		]
+	}
+}
